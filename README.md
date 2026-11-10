@@ -61,12 +61,23 @@ If you have cloned this repository and want to run the landscape locally:
 
 ## Editing data
 
-Entries are maintained as one YAML file per item under `tools/`, `apis/`,
-`portals/`, `members/`, `examples/` and `profiles/`, rather than directly in
-`data.yml`. Each directory becomes a group (tab) in the landscape: Tools,
-APIs, Portals, Members, Profiles and Examples. `data.yml`, `guide.yml` and the
+Entries are maintained as one YAML file per item under `tools/`,
+`tools-adjacent/`, `apis/`, `portals/`, `members/`, `examples/` and
+`profiles/`, rather than directly in `data.yml`. Each directory becomes a
+group (tab) in the landscape: DDI-native Tools, APIs, Portals, Members,
+Profiles, Examples and DDI-adjacent Tools. `data.yml`, `guide.yml` and the
 `groups` block in `settings.yml` are generated and should not be edited by
-hand. 
+hand.
+
+- `tools/` holds **DDI-native tools**: tools with built-in support for a DDI
+  standard (e.g. DDI import/export or a DDI-based data model).
+- `tools-adjacent/` holds **DDI-adjacent tools**: tools that are relevant to
+  DDI adopters (e.g. survey platforms) but do not implement a DDI standard
+  themselves. They appear in the landscape but are left out of `guide.yml`,
+  which covers only DDI-native tools and community entries. landscape2 shows
+  every item of a category in each tab that lists that category, so
+  DDI-native and DDI-adjacent tools must never share a category;
+  `build_data.py` fails if they do.
 
 Information about the supported field can also be found here: 
 [Landscape2 data.yml](https://github.com/cncf/landscape2/blob/main/docs/config/data.yml)
@@ -74,14 +85,14 @@ Information about the supported field can also be found here:
 - `structure.yml` lists the categories and subcategories, in display order.
   An optional `guide` field on a category or subcategory is used as its
   introduction text in `guide.yml`.
-- `tools/<tool>.yml` holds one tool's data: `category`, `subcategory`, and
+- `tools/<tool>.yml` (or `tools-adjacent/<tool>.yml`) holds one tool's data: `category`, `subcategory`, and
   `order` (position within the subcategory), followed by the usual landscape2
   item fields (`name`, `homepage_url`, `description`, `extra`, etc.). A tool
   listed under more than one subcategory (e.g. EpiData Software) gets a
   separate file per placement.
 
 To add, remove, or edit a tool, change the relevant file(s) under `tools/`
-(and `structure.yml` if you're adding a new category/subcategory), then
+or `tools-adjacent/` (and `structure.yml` if you're adding a new category/subcategory), then
 regenerate `data.yml` and `guide.yml`:
 
     python3 scripts/build_data.py
