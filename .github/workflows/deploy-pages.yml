@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  LANDSCAPE2_VERSION: v1.1.0
+  LANDSCAPE2_VERSION: v1.2.0
 
 jobs:
   build:
