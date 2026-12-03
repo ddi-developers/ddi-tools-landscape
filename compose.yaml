@@ -1,0 +1,12 @@
+services:
+  landscape:
+    image: ddi-tools-landscape
+    build:
+      context: ./docker
+    volumes:
+      - .:/landscape
+    ports:
+      - "${PORT:-8000}:${PORT:-8000}"
+    environment:
+      PORT: "${PORT:-8000}"
+    command: ["build-serve"]

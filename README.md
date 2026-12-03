@@ -118,6 +118,20 @@ Chrome/Chromium (to keep it small), so landscape2 skips the landscape
 screenshot (`docs/landscape.png` and `.pdf` in the download menu) with a
 warning; CI's runner has Chrome and creates it.
 
+### Using Docker Compose
+
+From the repository root, build the image, build the landscape and serve it at
+http://localhost:8000 with:
+
+    docker compose up --build
+
+Stop it with Ctrl+C. To build the landscape without serving it, run:
+
+    docker compose run --rm landscape build
+
+Set `PORT` to change the serving port, e.g. `PORT=8080 docker compose up --build`
+in POSIX shells or `$env:PORT=8080; docker compose up --build` in PowerShell.
+
 ## Editing data
 
 Entries are maintained as one YAML file per item under `tools/`,
