@@ -3,7 +3,7 @@ subcategory: Data Protection
 order: 1
 name: DDI Data Description Statistics Protection Software
 homepage_url: http://www.adp.fdv.uni-lj.si/eng/za_uporabnike/usposabljanje_uporabnikov/orodje_zascita_statistik/
-logo: ddi-protection.svg
+logo: tool.svg
 description: Tool for anonymisation of DDI-standard univariate statistics, protecting aggregated
   data directly in XML.
 license: Freeware

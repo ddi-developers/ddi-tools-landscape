@@ -3,7 +3,7 @@ subcategory: Questionnaire Editors
 order: 7
 name: GESIS AppKit
 homepage_url: https://www.gesis.org/en/gesis-appkit/about-appkit
-logo: gesis-appkit.svg
+logo: tool.svg
 description: Smartphone app and web dashboard for designing and running mobile surveys, e.g. experience
   sampling and ambulatory assessment studies.
 license: Apache-2.0

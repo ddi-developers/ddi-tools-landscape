@@ -475,7 +475,7 @@ categories:
     items:
     - name: DDI 3.0 Editor-Lite
       homepage_url: http://www.ddialliance.org/hubfs/sites/default/files/ddi3/editor-lite-3/DDI_v2dot2.htm
-      logo: ddi3-editor-lite.svg
+      logo: tool.svg
       description: |
         Authoring tool produced by ICPSR that supports production of DDI 3.0 instances.
 
@@ -508,7 +508,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.0
     - name: DdiEditor
       homepage_url: http://code.google.com/p/ddieditor/
-      logo: ddieditor.svg
+      logo: tool.svg
       description: |
         Key tool in a framework of data processing tools and processes for survey datasets.
 
@@ -544,7 +544,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.1
     - name: DDI with R
       homepage_url: https://cran.r-project.org/web/packages/DDIwR/index.html
-      logo: ddiwr.svg
+      logo: tool.svg
       description: |
         R package to create, edit, and validate DDI Codebook 2.6 using R commands.
 
@@ -572,7 +572,7 @@ categories:
     items:
     - name: Colectica for Excel
       homepage_url: https://www.colectica.com/software/colecticaforexcel/
-      logo: colectica-excel.svg
+      logo: tool.svg
       description: |
         Free tool to document spreadsheet data using the DDI standard.
 
@@ -618,7 +618,7 @@ categories:
     items:
     - name: Insee Questionnaire Suite
       homepage_url: https://github.com/InseeFr
-      logo: insee-questionnaire-suite.svg
+      logo: tool.svg
       description: |
         Insee's questionnaire design and generation tool chain (Pogues, Eno, Lunatic) based on an internal JSON model and DDI 3.3.
 
@@ -670,7 +670,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.3
     - name: StatCan EQDT
       homepage_url: https://www.statcan.gc.ca
-      logo: statcan-eqdt.svg
+      logo: tool.svg
       description: |
         Statistics Canada's questionnaire design tool, built on DDI Lifecycle 3.3.
 
@@ -850,7 +850,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.2
     - name: queXML
       homepage_url: https://quexml.acspri.org.au
-      logo: quexml.svg
+      logo: tool.svg
       description: |
         Simple XML schema for designing questionnaires, compatible with DDI.
 
@@ -909,7 +909,7 @@ categories:
     items:
     - name: EpiData Software
       homepage_url: http://www.epidata.dk/
-      logo: epidata.svg
+      logo: tool.svg
       description: |
         Software package for data definitions, documentation, entry, and analysis based on DDI standards.
 
@@ -1008,7 +1008,7 @@ categories:
       - DDI Standards / DDI Codebook 2.1
     - name: DDI DExT
       homepage_url: http://www.docstoc.com/docs/159004579/Quantitative-DExT-project---DExT---UK-Data-Archive
-      logo: ddidext.svg
+      logo: tool.svg
       description: |
         Tool to import data and DDI metadata from SPSS files with conversion to ASCII and re-export to SAS, Stata, and SPSS.
 
@@ -1260,7 +1260,7 @@ categories:
     items:
     - name: DDI Index
       homepage_url: http://assda.anu.edu.au/ddiindex.html
-      logo: ddi-index.svg
+      logo: tool.svg
       description: |
         Java/JavaScript application for indexing and searching XML files created in DDI format.
 
@@ -1284,7 +1284,7 @@ categories:
     items:
     - name: Colectica Resolver
       homepage_url: http://resolver.colectica.com
-      logo: colectica-resolver.svg
+      logo: tool.svg
       description: |
         DNS-based resolution service for DDI3 agency identifiers and related metadata.
 
@@ -1317,7 +1317,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.3
     - name: Colectica Resolver Library
       homepage_url: http://resolver.colectica.com/Home/Develop
-      logo: colectica-resolver-library.svg
+      logo: tool.svg
       description: |
         Library for integrating DNS-based data resolution in applications (.NET and Java).
 
@@ -1354,7 +1354,7 @@ categories:
     items:
     - name: DDI Data Description Statistics Protection Software
       homepage_url: http://www.adp.fdv.uni-lj.si/eng/za_uporabnike/usposabljanje_uporabnikov/orodje_zascita_statistik/
-      logo: ddi-protection.svg
+      logo: tool.svg
       description: |
         Tool for anonymisation of DDI-standard univariate statistics, protecting aggregated data directly in XML.
 
@@ -1394,7 +1394,7 @@ categories:
     items:
     - name: EpiData Software
       homepage_url: http://www.epidata.dk/
-      logo: epidata.svg
+      logo: tool.svg
       description: |
         Software package for data definitions, documentation, entry, and analysis based on DDI standards.
 
@@ -1661,7 +1661,7 @@ categories:
           ddi_standards: None (no DDI support implemented)
     - name: GESIS AppKit
       homepage_url: https://www.gesis.org/en/gesis-appkit/about-appkit
-      logo: gesis-appkit.svg
+      logo: tool.svg
       description: |
         Smartphone app and web dashboard for designing and running mobile surveys, e.g. experience sampling and ambulatory assessment studies.
 
@@ -1758,7 +1758,7 @@ categories:
     items:
     - name: DDIProfileXSLT
       homepage_url: http://www.ddialliance.org/node/918
-      logo: ddiprofilexslt.svg
+      logo: tool.svg
       description: |
         XSLT scripts to create and render DDI Profiles in HTML.
 
@@ -1802,7 +1802,7 @@ categories:
     items:
     - name: DDI 3.0 Core
       homepage_url: https://ddialliance.org/hubfs/sites/default/files/bp/CORE_Profile_FinalDDI3.xml
-      logo: ddi3-core.svg
+      logo: profile.svg
       description: |
         Recommended elements for DDI 3.0, formerly DDI Lite.
 

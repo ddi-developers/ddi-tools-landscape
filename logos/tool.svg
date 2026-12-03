@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Tool">
+  <title>Tool</title>
+  <defs>
+    <!-- Cuts the open jaw out of the wrench head -->
+    <mask id="jaw">
+      <rect width="120" height="120" fill="#ffffff"/>
+      <rect x="51" y="-2" width="18" height="30" rx="3" fill="#000000"/>
+    </mask>
+  </defs>
+  <g transform="rotate(45 60 60)" fill="#003366" mask="url(#jaw)">
+    <circle cx="60" cy="28" r="24"/>
+    <rect x="51" y="36" width="18" height="78" rx="9"/>
+  </g>
+</svg>
