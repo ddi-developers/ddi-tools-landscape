@@ -6,6 +6,7 @@ homepage_url: https://nada.ihsn.org/
 logo: ihsn.svg
 description: Web-based cataloging system for researchers to browse, search, compare, and download
   census or survey information.
+repo-url: https://github.com/ihsn/nada
 license: MIT
 extra:
   summary_tags: DDI, Catalog, Web, Open Source

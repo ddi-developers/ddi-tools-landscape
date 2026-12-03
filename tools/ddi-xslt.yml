@@ -15,7 +15,7 @@ extra:
   annotations:
     availability: Alpha release
     institution_name: Danish Data Archive, GESIS
-    authors: Dan Kristiansen, Jannik Vestergaard Jensen, Thomas Bosch, Benjamin Zapilko
+    authors: Dan Kristiansen, Jannik Vestergaard Jensen, Thomas Bosch, Benjamin Zapilko, Olof Olsson, Victoria Lubitch
     contact_email: olof.olsson@snd.gu.se
     support: Community-driven support
     ddi_standards: DDI Codebook 2.1; DDI Lifecycle 3.1
