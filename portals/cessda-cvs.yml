@@ -1,0 +1,14 @@
+category: DDI Portals
+subcategory: Vocabulary Services & Resources
+order: 2
+name: CESSDA Vocabulary Service (CVS)
+homepage_url: https://vocabularies.cessda.eu/
+logo: cessda-vs.png
+description: Discover, browse, and download CESSDA controlled vocabularies in a variety of languages.
+extra:
+  summary_tags: DDI, Vocabulary, Controlled Vocabulary, Multilingual
+  summary_use_case: Controlled vocabulary discovery
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: CESSDA

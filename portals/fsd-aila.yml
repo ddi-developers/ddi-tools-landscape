@@ -1,0 +1,15 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.5
+order: 2
+name: Aila Data Service
+homepage_url: https://services.fsd.tuni.fi/catalogue/index?lang=en&study_language=en
+logo: fsd-aila.png
+description: Browse and discover social science datasets archived by FSD. Some datasets are openly downloadable; access to others requires registration and acceptance of their terms.
+extra:
+  summary_tags: DDI, Catalogue, Discovery, Data Archive
+  summary_use_case: Find and access research datasets archived at FSD
+  summary_personas: Researchers, students, teachers, data managers
+  annotations:
+    availability: In production
+    institution_name: Finnish Social Science Data Archive (FSD)
+    ddi_standards: DDI Codebook 2.5

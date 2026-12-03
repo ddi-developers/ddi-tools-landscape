@@ -1,0 +1,18 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.5
+order: 1
+name: CESSDA Data Catalogue
+homepage_url: https://datacatalogue.cessda.eu/
+logo: cessda-dc.png
+description: Search and discover social science data collections from CESSDA Service Providers across Europe.
+extra:
+  summary_tags: DDI, Catalogue, Discovery, Aggregator
+  summary_use_case: Data discovery
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: CESSDA
+    ddi_standards: DDI Codebook 2.5, DDI Lifecycle 3.2, DDI Lifecycle 3.3
+second_path:
+  - DDI Portals / DDI Lifecycle 3.2
+  - DDI Portals / DDI Lifecycle 3.3

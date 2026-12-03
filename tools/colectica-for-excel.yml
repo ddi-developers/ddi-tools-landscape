@@ -3,7 +3,7 @@ subcategory: Data Documentation
 order: 1
 name: Colectica for Excel
 homepage_url: https://www.colectica.com/software/colecticaforexcel/
-logo: tool.svg
+logo: colectica.png
 description: Free tool to document spreadsheet data using the DDI standard.
 repo_url: https://github.com/Colectica/Excel
 license: Freeware

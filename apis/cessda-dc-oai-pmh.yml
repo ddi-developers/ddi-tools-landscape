@@ -1,0 +1,15 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 1
+name: CESSDA Data Catalogue OAI-PMH
+homepage_url: https://datacatalogue.cessda.eu/oai-pmh/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: cessda-dc.png
+description: OAI-PMH 2.0 endpoint for harvesting CESSDA Data Catalogue records as DDI Codebook 2.5, Dublin Core, or DataCite.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting, Catalogue
+  summary_use_case: Harvest study metadata from the CESSDA Data Catalogue
+  summary_personas: Data managers, repository developers, researchers
+  annotations:
+    availability: In production
+    institution_name: CESSDA
+    ddi_standards: DDI Codebook 2.5

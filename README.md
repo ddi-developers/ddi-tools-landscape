@@ -6,58 +6,39 @@ This repository contains the initial version of the DDI Tools Landscape created 
 
 The landscape is built using [Landscape2](https://github.com/cncf/landscape2), an open-source tool for visualising and exploring technology ecosystems.
 
-## Landscape creation steps
+## Install and run locally
 
-This landscape was created with the following steps:
+Run these commands from the repository root.
 
-1. **Install Landscape2**
+1. **Install Landscape2 v1.2.0**, the version used by CI:
 
-   curl --proto '=https' --tlsv1.2 -LsSf https://github.com/cncf/landscape2/releases/download/v1.1.0/landscape2-installer.sh | sh
+       curl --proto '=https' --tlsv1.2 -LsSf \
+         https://github.com/cncf/landscape2/releases/download/v1.2.0/landscape2-installer.sh | sh
 
-   After installation, you may need to restart your shell session.
+2. **Optionally regenerate the data files.** If you changed item YAML files or
+   `structure.yml` and have not edited `data.yml` directly, run this to
+   regenerate `data.yml`, `guide.yml` and the groups in `settings.yml`:
 
-2. **Create a new landscape directory**
+       python3 scripts/build_data.py
 
-   landscape2 new --output-dir ddi-tools
+   This step requires Python 3 and PyYAML (`python3 -m pip install pyyaml`).
 
-3. **(Optional) Sync or copy your landscape directory as needed**
+3. **Build and patch the landscape:**
 
-   Use your preferred method (e.g., rsync, scp, or file manager) to move or back up the `ddi-tools` directory between systems.
+       landscape2 build \
+         --data-file data.yml \
+         --settings-file settings.yml \
+         --guide-file guide.yml \
+         --games-file games.yml \
+         --logos-path logos \
+         --output-dir build
+       python3 scripts/patch_build.py
 
-4. **Build the landscape**
+4. **Serve it locally:**
 
-   cd ddi-tools
-   landscape2 build --data-file data.yml --settings-file settings.yml --guide-file guide.yml --games-file games.yml --logos-path logos --output-dir build
-   python3 scripts/patch_build.py
+       landscape2 serve --landscape-dir build
 
-5. **Serve the landscape locally**
-
-   landscape2 serve --landscape-dir build
-
-   The landscape will be available at http://localhost:8080 by default.
-
-## How to run this landscape from a clone
-
-If you have cloned this repository and want to run the landscape locally:
-
-1. **Install Landscape2** (if not already installed)
-
-   curl --proto '=https' --tlsv1.2 -LsSf https://github.com/cncf/landscape2/releases/download/v1.2.0/landscape2-installer.sh | sh
-
-2. **Navigate to the project directory**
-
-   cd ddi-tools-landscape
-
-3. **Build the landscape**
-
-   landscape2 build --data-file data.yml --settings-file settings.yml --guide-file guide.yml --games-file games.yml --logos-path logos --output-dir build
-   python3 scripts/patch_build.py
-
-4. **Serve the landscape locally**
-
-   landscape2 serve --landscape-dir build
-
-   The landscape will be available at http://localhost:8080 by default.
+   Open http://localhost:8080.
 
 ## Building with Docker
 

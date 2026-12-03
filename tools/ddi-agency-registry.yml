@@ -1,0 +1,14 @@
+category: DDI Repositories & Discovery
+subcategory: Identifier Resolution
+order: 2
+name: DDI Agency Registry
+homepage_url: https://registry.ddialliance.org/
+logo: ddi-logo.png
+description: Register and look up DDI agency identifiers and discover an agency's listed services through the DNS-based DDI Agency Resolver.
+extra:
+  summary_tags: DDI, Registry, Resolver, DNS
+  summary_use_case: Register agency identifiers and discover agency services.
+  summary_personas: Metadata agencies, developers, data managers
+  annotations:
+    availability: In production
+    institution_name: DDI Alliance
