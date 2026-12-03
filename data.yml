@@ -473,42 +473,9 @@ categories:
       - DDI Standards / DDI Lifecycle 3.2
   - name: Metadata Editors
     items:
-    - name: DDI 3.0 Editor-Lite
-      homepage_url: http://www.ddialliance.org/hubfs/sites/default/files/ddi3/editor-lite-3/DDI_v2dot2.htm
-      logo: ddi3-editor-lite.svg
-      description: |
-        Authoring tool produced by ICPSR that supports production of DDI 3.0 instances.
-
-        Availability: No longer developed, but still available
-
-        Institution Name: ICPSR
-
-        Authors: Aalap Doshi, Sanda Ionescu
-
-        Contact Email: sandai@umich.edu
-
-        Latest Version: 2.2
-
-        DDI Standards: DDI Lifecycle 3.0
-      license: GNU Lesser General Public License (LGPL)
-      extra:
-        summary_tags: DDI, Editor, Open Source
-        summary_use_case: Generates DDI 3.0 XML markup for basic study and variable-level
-          descriptions.
-        summary_integrations: Java, Adobe Flex; Win32
-        summary_personas: Data managers, researchers
-        annotations:
-          availability: No longer developed, but still available
-          institution_name: ICPSR
-          authors: Aalap Doshi, Sanda Ionescu
-          contact_email: sandai@umich.edu
-          latest_version: '2.2'
-          ddi_standards: DDI Lifecycle 3.0
-      second_path:
-      - DDI Standards / DDI Lifecycle 3.0
     - name: DdiEditor
       homepage_url: http://code.google.com/p/ddieditor/
-      logo: ddieditor.svg
+      logo: tool.svg
       description: |
         Key tool in a framework of data processing tools and processes for survey datasets.
 
@@ -544,7 +511,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.1
     - name: DDI with R
       homepage_url: https://cran.r-project.org/web/packages/DDIwR/index.html
-      logo: ddiwr.svg
+      logo: tool.svg
       description: |
         R package to create, edit, and validate DDI Codebook 2.6 using R commands.
 
@@ -572,7 +539,7 @@ categories:
     items:
     - name: Colectica for Excel
       homepage_url: https://www.colectica.com/software/colecticaforexcel/
-      logo: colectica-excel.svg
+      logo: colectica.png
       description: |
         Free tool to document spreadsheet data using the DDI standard.
 
@@ -634,7 +601,7 @@ categories:
     items:
     - name: Insee Questionnaire Suite
       homepage_url: https://github.com/InseeFr
-      logo: insee-questionnaire-suite.svg
+      logo: tool.svg
       description: |
         Insee's questionnaire design and generation tool chain (Pogues, Eno, Lunatic) based on an internal JSON model and DDI 3.3.
 
@@ -686,7 +653,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.3
     - name: StatCan EQDT
       homepage_url: https://www.statcan.gc.ca
-      logo: statcan-eqdt.svg
+      logo: tool.svg
       description: |
         Statistics Canada's questionnaire design tool, built on DDI Lifecycle 3.3.
 
@@ -866,7 +833,7 @@ categories:
       - DDI Standards / DDI Lifecycle 3.2
     - name: queXML
       homepage_url: https://quexml.acspri.org.au
-      logo: quexml.svg
+      logo: tool.svg
       description: |
         Simple XML schema for designing questionnaires, compatible with DDI.
 
@@ -925,7 +892,7 @@ categories:
     items:
     - name: EpiData Software
       homepage_url: http://www.epidata.dk/
-      logo: epidata.svg
+      logo: tool.svg
       description: |
         Software package for data definitions, documentation, entry, and analysis based on DDI standards.
 
@@ -985,6 +952,8 @@ categories:
       description: |
         Online DDI to DDL conversion service.
 
+        Availability: Available; page last modified in 2007
+
         Institution Name: CSM Program, Univ. of California, Berkeley
 
         Contact Email: sda@berkeley.edu
@@ -997,6 +966,7 @@ categories:
         summary_integrations: Web-based; OS independent
         summary_personas: Data managers
         annotations:
+          availability: Available; page last modified in 2007
           institution_name: CSM Program, Univ. of California, Berkeley
           contact_email: sda@berkeley.edu
           ddi_standards: DDI Codebook 2.1
@@ -1022,43 +992,6 @@ categories:
           ddi_standards: DDI Codebook 2.1
       second_path:
       - DDI Standards / DDI Codebook 2.1
-    - name: DDI DExT
-      homepage_url: http://www.docstoc.com/docs/159004579/Quantitative-DExT-project---DExT---UK-Data-Archive
-      logo: ddidext.svg
-      description: |
-        Tool to import data and DDI metadata from SPSS files with conversion to ASCII and re-export to SAS, Stata, and SPSS.
-
-        Availability: No longer developed, but still available
-
-        Institution Name: Open Data Foundation
-
-        Authors: Pascal Heus
-
-        Contact Email: info@opendatafoundation.org
-
-        Latest Version: 20080426
-
-        Support: None
-
-        DDI Standards: DDI Codebook 2.1; DDI Lifecycle 3.0
-      license: GNU Lesser General Public License (LGPL)
-      extra:
-        summary_tags: DDI, DExT, Converter, Open Source
-        summary_use_case: Import SPSS, convert to ASCII, and re-export; supports DDI 2.x/3.0
-          metadata.
-        summary_integrations: Java, Eclipse RCP; Win32, Other
-        summary_personas: Data managers
-        annotations:
-          availability: No longer developed, but still available
-          institution_name: Open Data Foundation
-          authors: Pascal Heus
-          contact_email: info@opendatafoundation.org
-          latest_version: '20080426'
-          support: None
-          ddi_standards: DDI Codebook 2.1; DDI Lifecycle 3.0
-      second_path:
-      - DDI Standards / DDI Codebook 2.1
-      - DDI Standards / DDI Lifecycle 3.0
   - name: Transformation
     items:
     - name: DDI-XSLT
@@ -1095,35 +1028,6 @@ categories:
       second_path:
       - DDI Standards / DDI Codebook 2.1
       - DDI Standards / DDI Lifecycle 3.1
-    - name: DDI to HTML Stylesheet
-      homepage_url: http://www.icpsr.umich.edu
-      logo: icpsr.png
-      description: |
-        Tool to transform and format content of DDI documents as HTML pages.
-
-        Availability: No longer developed, but still available
-
-        Institution Name: ICPSR
-
-        Latest Version: 1.0
-
-        Support: Community-driven support
-
-        DDI Standards: DDI Codebook 2.0
-      license: Information not available
-      extra:
-        summary_tags: DDI, XSLT, Transformation, Freeware
-        summary_use_case: Transform DDI documents to HTML.
-        summary_integrations: XSLT; Win32
-        summary_personas: Data managers
-        annotations:
-          availability: No longer developed, but still available
-          institution_name: ICPSR
-          latest_version: '1.0'
-          support: Community-driven support
-          ddi_standards: DDI Codebook 2.0
-      second_path:
-      - DDI Standards / DDI Codebook 2.0
 - name: DDI Repositories & Discovery
   subcategories:
   - name: Repositories & Catalogues
@@ -1160,12 +1064,13 @@ categories:
       - DDI Standards / DDI Codebook 2.1
       - DDI Standards / DDI Codebook 2.5
     - name: CED2AR
-      homepage_url: https://www.ncrn.cornell.edu/projects/#Metadata_Standards_and_Tools
+      homepage_url: https://github.com/ncrncornell/ced2ar
+      license: CC BY-NC-SA 4.0 International
       logo: ced2ar.png
       description: |
         Lightweight DDI 2.5 repository for data documentation and access.
 
-        Availability: In production
+        Availability: Repository archived on 29 October 2024; source remains available
 
         Institution Name: Cornell University
 
@@ -1175,23 +1080,18 @@ categories:
 
         Latest Version: 2.5
 
-        Support: Community-driven support
-
         DDI Standards: DDI Codebook 2.5
-      repo_url: https://github.com/ncrncornell/ced2ar
-      license: CC BY-NC-SA 4.0 International
       extra:
         summary_tags: DDI, Repository, Index, Search, Open Source
         summary_use_case: Supports data documentation and access for research projects.
         summary_integrations: Java, JavaScript, XQuery; Win32
         summary_personas: Data archivists, researchers
         annotations:
-          availability: In production
+          availability: Repository archived on 29 October 2024; source remains available
           institution_name: Cornell University
           authors: CED2AR development team
           contact_email: ced2ar-devs-l@cornell.edu
           latest_version: '2.5'
-          support: Community-driven support
           ddi_standards: DDI Codebook 2.5
       second_path:
       - DDI Standards / DDI Codebook 2.5
@@ -1273,144 +1173,34 @@ categories:
       - DDI Standards / DDI Lifecycle 3.2
       - DDI Standards / DDI Lifecycle 3.3
   - name: Search & Indexing
-    items:
-    - name: DDI Index
-      homepage_url: http://assda.anu.edu.au/ddiindex.html
-      logo: ddi-index.svg
-      description: |
-        Java/JavaScript application for indexing and searching XML files created in DDI format.
-
-        Availability: Unknown
-
-        Institution Name: Australian Social Science Data Archive
-
-        DDI Standards: DDI Codebook 2.1
-      license: Freeware
-      extra:
-        summary_tags: DDI, Index, Search, Freeware
-        summary_use_case: Index and search DDI XML files using Lucene.
-        summary_personas: Data managers
-        annotations:
-          availability: Unknown
-          institution_name: Australian Social Science Data Archive
-          ddi_standards: DDI Codebook 2.1
-      second_path:
-      - DDI Standards / DDI Codebook 2.1
+    items: []
   - name: Identifier Resolution
     items:
-    - name: Colectica Resolver
-      homepage_url: http://resolver.colectica.com
-      logo: colectica-resolver.svg
+    - name: DDI Agency Registry
+      homepage_url: https://registry.ddialliance.org/
+      logo: ddi-logo.png
       description: |
-        DNS-based resolution service for DDI3 agency identifiers and related metadata.
+        Register and look up DDI agency identifiers and discover an agency's listed services through the DNS-based DDI Agency Resolver.
 
-        Availability: Unknown
+        Availability: In production
 
-        Institution Name: Colectica
-
-        Institution URL: http://www.colectica.com/
-
-        Authors: Jeremy Iverson, Dan Smith
-
-        Contact Email: support@colectica.com
-
-        DDI Standards: DDI Lifecycle 3.1, 3.2, 3.3
-      license: Freeware
+        Institution Name: DDI Alliance
       extra:
-        summary_tags: DDI, Resolver, DNS, Freeware
-        summary_use_case: Resolve DDI3 agency identifiers and metadata via DNS.
-        summary_personas: Developers, data managers
+        summary_tags: DDI, Registry, Resolver, DNS
+        summary_use_case: Register agency identifiers and discover agency services.
+        summary_personas: Metadata agencies, developers, data managers
         annotations:
-          availability: Unknown
-          institution_name: Colectica
-          institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
-          contact_email: support@colectica.com
-          ddi_standards: DDI Lifecycle 3.1, 3.2, 3.3
-      second_path:
-      - DDI Standards / DDI Lifecycle 3.1
-      - DDI Standards / DDI Lifecycle 3.2
-      - DDI Standards / DDI Lifecycle 3.3
-    - name: Colectica Resolver Library
-      homepage_url: http://resolver.colectica.com/Home/Develop
-      logo: colectica-resolver-library.svg
-      description: |
-        Library for integrating DNS-based data resolution in applications (.NET and Java).
-
-        Availability: Unknown
-
-        Institution Name: Colectica
-
-        Institution URL: http://www.colectica.com/
-
-        Authors: Jeremy Iverson, Dan Smith
-
-        Contact Email: support@colectica.com
-
-        DDI Standards: DDI Lifecycle 3.1, 3.2, 3.3
-      license: Freeware
-      extra:
-        summary_tags: DDI, Resolver, Library, Freeware
-        summary_use_case: Integrate DNS-based data resolution in .NET and Java applications.
-        summary_personas: .NET/Java developers
-        annotations:
-          availability: Unknown
-          institution_name: Colectica
-          institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
-          contact_email: support@colectica.com
-          ddi_standards: DDI Lifecycle 3.1, 3.2, 3.3
-      second_path:
-      - DDI Standards / DDI Lifecycle 3.1
-      - DDI Standards / DDI Lifecycle 3.2
-      - DDI Standards / DDI Lifecycle 3.3
+          availability: In production
+          institution_name: DDI Alliance
 - name: Statistical & Research Data Tools
   subcategories:
   - name: Data Protection
-    items:
-    - name: DDI Data Description Statistics Protection Software
-      homepage_url: http://www.adp.fdv.uni-lj.si/eng/za_uporabnike/usposabljanje_uporabnikov/orodje_zascita_statistik/
-      logo: ddi-protection.svg
-      description: |
-        Tool for anonymisation of DDI-standard univariate statistics, protecting aggregated data directly in XML.
-
-        Availability: Beta release
-
-        Institution Name: Social Science Data Archives (University of Ljubljana, Slovenia)
-
-        Authors: Sebastian Kočar, Katarina Stupica
-
-        Contact Email: sebastian.kocar@fdv.uni-lj.si
-
-        Latest Version: 1.1
-
-        Support: Community-driven support
-
-        DDI Standards: DDI Codebook 2.0, 2.1, 2.5
-      license: Freeware
-      extra:
-        summary_tags: DDI, Protection, Anonymisation, Freeware
-        summary_use_case: Anonymise univariate statistics in DDI XML using various data-protection
-          methods.
-        summary_integrations: Python; Win32
-        summary_personas: Data managers, researchers
-        annotations:
-          availability: Beta release
-          institution_name: Social Science Data Archives (University of Ljubljana, Slovenia)
-          authors: Sebastian Kočar, Katarina Stupica
-          contact_email: sebastian.kocar@fdv.uni-lj.si
-          latest_version: '1.1'
-          support: Community-driven support
-          ddi_standards: DDI Codebook 2.0, 2.1, 2.5
-      second_path:
-      - DDI Standards / DDI Codebook 2.0
-      - DDI Standards / DDI Codebook 2.1
-      - DDI Standards / DDI Codebook 2.5
+    items: []
   - name: Data Analysis & Preparation
     items:
     - name: EpiData Software
       homepage_url: http://www.epidata.dk/
-      logo: epidata.svg
+      logo: tool.svg
       description: |
         Software package for data definitions, documentation, entry, and analysis based on DDI standards.
 
@@ -1677,7 +1467,7 @@ categories:
           ddi_standards: None (no DDI support implemented)
     - name: GESIS AppKit
       homepage_url: https://www.gesis.org/en/gesis-appkit/about-appkit
-      logo: gesis-appkit.svg
+      logo: tool.svg
       description: |
         Smartphone app and web dashboard for designing and running mobile surveys, e.g. experience sampling and ambulatory assessment studies.
 
@@ -1870,7 +1660,7 @@ categories:
     items:
     - name: DDIProfileXSLT
       homepage_url: http://www.ddialliance.org/node/918
-      logo: ddiprofilexslt.svg
+      logo: tool.svg
       description: |
         XSLT scripts to create and render DDI Profiles in HTML.
 
@@ -1914,7 +1704,7 @@ categories:
     items:
     - name: DDI 3.0 Core
       homepage_url: https://ddialliance.org/hubfs/sites/default/files/bp/CORE_Profile_FinalDDI3.xml
-      logo: ddi3-core.svg
+      logo: profile.svg
       description: |
         Recommended elements for DDI 3.0, formerly DDI Lite.
 
@@ -2010,8 +1800,8 @@ categories:
     items: []
   - name: DDI Codebook 2.5
     items:
-    - name: CESSDA Data Catalogue OAI-PMH API
-      homepage_url: https://datacatalogue.cessda.eu/oai-pmh/v0/oai?verb=Identify
+    - name: CESSDA Data Catalogue OAI-PMH
+      homepage_url: https://datacatalogue.cessda.eu/oai-pmh/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25
       logo: cessda-dc.png
       description: |
         OAI-PMH 2.0 endpoint for harvesting CESSDA Data Catalogue records as DDI Codebook 2.5, Dublin Core, or DataCite.
@@ -2029,8 +1819,8 @@ categories:
           availability: In production
           institution_name: CESSDA
           ddi_standards: DDI Codebook 2.5
-    - name: FSD Aila OAI-PMH API
-      homepage_url: https://services.fsd.tuni.fi/v0/oai?verb=Identify
+    - name: FSD Aila OAI-PMH
+      homepage_url: https://services.fsd.tuni.fi/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25
       logo: fsd-aila.png
       description: |
         OAI-PMH 2.0 endpoint for harvesting FSD records in DDI Codebook 2.5 and other metadata formats.

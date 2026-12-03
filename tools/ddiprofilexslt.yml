@@ -3,7 +3,7 @@ subcategory: Profile Tooling
 order: 1
 name: DDIProfileXSLT
 homepage_url: http://www.ddialliance.org/node/918
-logo: ddiprofilexslt.svg
+logo: tool.svg
 description: XSLT scripts to create and render DDI Profiles in HTML.
 license: Information not available
 extra:
