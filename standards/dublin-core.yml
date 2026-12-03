@@ -1,0 +1,19 @@
+category: Related Standards
+subcategory: Descriptive Metadata
+order: 1
+name: Dublin Core
+homepage_url: https://www.dublincore.org/specifications/dublin-core/
+logo: dublin-core.svg
+description: A small, widely used set of metadata terms for describing resources of any kind, from web pages to datasets. The core of 15 elements (Title, Creator, Subject, Description, Publisher, Date, Identifier, Rights, etc.) is extended by the DCMI Metadata Terms. Dublin Core is often used to make DDI-documented studies and datasets findable in general-purpose catalogues and repositories, and many DDI elements map to Dublin Core terms.
+license: CC BY 4.0
+extra:
+  summary_tags: Metadata Standard, Descriptive Metadata, RDF
+  summary_use_case: Basic, cross-domain description of resources for discovery and exchange; DDI Codebook citation and study-level metadata map to Dublin Core terms.
+  summary_personas: Metadata librarians, Data archivists, Repository managers
+  annotations:
+    maintainer: Dublin Core Metadata Initiative (DCMI)
+    maintainer_url: https://www.dublincore.org
+    standardisation: ISO 15836-1:2017, ISO 15836-2:2019, IETF RFC 5013, ANSI/NISO Z39.85
+    serialisations: RDF (Turtle, RDF/XML), XML, HTML meta tags
+    specification_url: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+    ddi_relation: DDI Codebook embeds Dublin Core elements for citation information, and DDI Lifecycle and DDI-CDI metadata are commonly exposed as Dublin Core for harvesting (e.g. via OAI-PMH).

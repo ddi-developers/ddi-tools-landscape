@@ -62,10 +62,11 @@ If you have cloned this repository and want to run the landscape locally:
 ## Editing data
 
 Entries are maintained as one YAML file per item under `tools/`,
-`tools-adjacent/`, `apis/`, `portals/`, `members/`, `examples/` and
-`profiles/`, rather than directly in `data.yml`. Each directory becomes a
-group (tab) in the landscape: DDI-native Tools, APIs, Portals, Members,
-Profiles, Examples and DDI-adjacent Tools. `data.yml`, `guide.yml` and the
+`tools-adjacent/`, `apis/`, `portals/`, `members/`, `examples/`,
+`profiles/` and `standards/`, rather than directly in `data.yml`. Each
+directory becomes a group (tab) in the landscape: DDI-native Tools, APIs,
+Portals, Members, Profiles, Examples, DDI-adjacent Tools and Related
+Standards. `data.yml`, `guide.yml` and the
 `groups` block in `settings.yml` are generated and should not be edited by
 hand.
 
@@ -78,6 +79,11 @@ hand.
   every item of a category in each tab that lists that category, so
   DDI-native and DDI-adjacent tools must never share a category;
   `build_data.py` fails if they do.
+- `standards/` holds **related standards**: metadata standards outside the
+  DDI family that are often used together with DDI (e.g. Dublin Core, SDMX,
+  DCAT). They use their own category, `Related Standards`, which must not be
+  shared with tools either (also checked by `build_data.py`). Unlike
+  DDI-adjacent tools, they are included in `guide.yml`.
 
 Information about the supported field can also be found here: 
 [Landscape2 data.yml](https://github.com/cncf/landscape2/blob/main/docs/config/data.yml)

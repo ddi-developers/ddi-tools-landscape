@@ -77,4 +77,8 @@ groups:
   alias: tools-adjacent
   categories:
   - Survey & Data Collection Platforms
+- name: Related Standards
+  alias: standards
+  categories:
+  - Related Standards
 # END GENERATED GROUPS

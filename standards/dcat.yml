@@ -1,0 +1,20 @@
+category: Related Standards
+subcategory: Data Catalogues
+order: 1
+name: DCAT
+homepage_url: https://www.w3.org/TR/vocab-dcat-3/
+logo: dcat.svg
+description: The Data Catalog Vocabulary (DCAT) is a W3C Recommendation, an RDF vocabulary for describing datasets, data services and their distributions in data catalogues. It enables interoperability between catalogues on the web and is the basis of application profiles such as DCAT-AP (used by European open data portals). DCAT reuses Dublin Core terms and is often used to publish DDI-documented datasets in open data and research data catalogues.
+license: W3C Document License
+extra:
+  summary_tags: Metadata Standard, Data Catalogue, RDF, Linked Data
+  summary_use_case: Publishing and federating dataset descriptions across data catalogues and portals, e.g. through DCAT-AP harvesting.
+  summary_personas: Data portal managers, Data managers, Developers
+  annotations:
+    maintainer: World Wide Web Consortium (W3C)
+    maintainer_url: https://www.w3.org/
+    standardisation: W3C Recommendation (DCAT version 3, 2024)
+    serialisations: RDF (Turtle, RDF/XML, JSON-LD)
+    application_profiles: DCAT-AP, GeoDCAT-AP, StatDCAT-AP, DCAT-AP for HVD
+    specification_url: https://www.w3.org/TR/vocab-dcat-3/
+    ddi_relation: DCAT provides the catalogue-level description of datasets whose detailed variable- and study-level documentation is held in DDI; StatDCAT-AP extends DCAT-AP for statistical datasets.

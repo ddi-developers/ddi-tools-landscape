@@ -1,0 +1,19 @@
+category: Related Standards
+subcategory: Statistical Data Exchange
+order: 1
+name: SDMX
+homepage_url: https://sdmx.org
+logo: sdmx.svg
+description: Statistical Data and Metadata eXchange (SDMX) is an international standard for exchanging and sharing aggregate statistical data and the structural metadata describing them, such as data structure definitions, code lists, concept schemes and dataflows. It is sponsored by BIS, ECB, Eurostat, IMF, OECD, UN and the World Bank, and is widely used by national statistical offices and international organisations. SDMX and DDI are complementary; DDI focuses on microdata and the data lifecycle, SDMX on aggregate data dissemination.
+license: Open (freely available specification)
+extra:
+  summary_tags: Metadata Standard, Statistical Data, Aggregate Data, Data Exchange
+  summary_use_case: Exchange and dissemination of aggregate statistical data and structural metadata between organisations, often through SDMX REST web services.
+  summary_personas: Official statisticians, Data managers, Developers
+  annotations:
+    maintainer: SDMX Sponsors (BIS, ECB, Eurostat, IMF, OECD, UN, World Bank)
+    maintainer_url: https://sdmx.org/about-sdmx/sdmx-sponsors/
+    standardisation: ISO 17369:2013 (SDMX 2.1); current version SDMX 3.0
+    serialisations: SDMX-ML (XML), SDMX-JSON, SDMX-CSV
+    specification_url: https://sdmx.org/standards-2/
+    ddi_relation: DDI and SDMX share many concepts (code lists, concepts, data structures); joint DDI-SDMX work and DDI-CDI describe how microdata documented in DDI relate to aggregates published in SDMX.

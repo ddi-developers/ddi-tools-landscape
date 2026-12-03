@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <rect x="4" y="4" width="232" height="112" rx="14" fill="#005a9c"/>
+  <text x="120" y="70" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#ffffff" text-anchor="middle">DCAT</text>
+  <text x="120" y="98" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">W3C Data Catalog Vocabulary</text>
+</svg>
