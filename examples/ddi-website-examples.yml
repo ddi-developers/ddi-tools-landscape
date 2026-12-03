@@ -1,0 +1,22 @@
+category: DDI Examples
+subcategory: DDI Lifecycle 3.3
+order: 1
+name: DDI AllianceExamples Collection
+homepage_url: https://ddialliance.org/markup-examples
+logo: ddi-logo.png
+description: Example collectionon the DDI Alliance website
+extra:
+  summary_tags: DDI Examples
+  summary_personas: Data managers, Developers
+  annotations:
+    institution_name: DDI Alliance
+    institution_url: https://ddialliance.org/
+    ddi_standards: DDI Codebook 2.1, DDI Codebook 2.5, DDI Lifecycle 3.1, DDI Lifecycle 3.2, DDI Lifecycle 3.1, DDI-CDI, SDTL, 
+second_path:
+- DDI Examples / DDI Codebook 2.1
+- DDI Examples / DDI Codebook 2.5
+- DDI Examples / DDI Lifecycle 3.1
+- DDI Examples / DDI Lifecycle 3.2
+- DDI Examples / DDI Lifecycle 3.3
+- DDI Examples / DDI-CDI
+- DDI Examples / SDTL

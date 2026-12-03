@@ -1,0 +1,15 @@
+category: DDI Portals
+subcategory: DDI Lifecycle 3.3
+order: 1
+name: GESIS Search
+homepage_url: https://search.gesis.org
+logo: gesis.svg
+description: Search for social science Studies and Variable alongside with Literature, Methods and many more
+extra:
+  summary_tags: DDI, Retrieval, Study descriptions, Variables
+  summary_use_case: 
+  summary_personas: Researchers, Data managers, Data librarians
+  annotations:
+    availability: In production
+    institution_name: GESIS
+    ddi_standards: 
