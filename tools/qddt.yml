@@ -5,6 +5,7 @@ name: QDDT
 homepage_url: https://github.com/DASISH/qddt-client/wiki
 logo: qddt.png
 description: Interactive, dynamic web-based tool for questionnaire design and documentation.
+repo-url: https://github.com/DASISH/qddt-client
 license: GPL
 extra:
   summary_tags: DDI, Questionnaire, Designer, Open Source

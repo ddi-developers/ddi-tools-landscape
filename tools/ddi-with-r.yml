@@ -5,6 +5,7 @@ name: DDI with R
 homepage_url: https://cran.r-project.org/web/packages/DDIwR/index.html
 logo: tool.svg
 description: R package to create, edit, and validate DDI Codebook 2.6 using R commands.
+repo_url: https://github.com/dusadrian/DDIwR
 license: GPL-3
 extra:
   summary_tags: DDI, R, Editor, Open Source
