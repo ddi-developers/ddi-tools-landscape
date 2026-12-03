@@ -42,11 +42,11 @@ If you have cloned this repository and want to run the landscape locally:
 
 1. **Install Landscape2** (if not already installed)
 
-   curl --proto '=https' --tlsv1.2 -LsSf https://github.com/cncf/landscape2/releases/download/v1.1.0/landscape2-installer.sh | sh
+   curl --proto '=https' --tlsv1.2 -LsSf https://github.com/cncf/landscape2/releases/download/v1.2.0/landscape2-installer.sh | sh
 
 2. **Navigate to the project directory**
 
-   cd ddi-tools
+   cd ddi-tools-landscape
 
 3. **Build the landscape**
 

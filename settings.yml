@@ -32,7 +32,6 @@ grid_items_size: large
 
 header:
   links:
-    homepage: "https://ddialliance.org"
     github: "https://github.com/ddialliance"
   logo: logos/ddi-logo.png
 

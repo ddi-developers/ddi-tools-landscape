@@ -15,8 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Keep in sync with the default LANDSCAPE2_VERSION in docker/Dockerfile.
-  LANDSCAPE2_VERSION: v1.1.0
+  LANDSCAPE2_VERSION: v1.2.0
 
 jobs:
   build:
