@@ -61,42 +61,50 @@ If you have cloned this repository and want to run the landscape locally:
 
 ## Building with Docker
 
-Instead of installing landscape2 locally (e.g. on Windows), you can build and
-serve the landscape with Docker. `docker/Dockerfile` builds an image with the
-same landscape2 version as CI (`LANDSCAPE2_VERSION` in
-`.github/workflows/deploy-pages.yml`, currently v1.1.0), installed with the
+Instead of installing landscape2 and Python locally (e.g. on Windows), you can
+run the whole pipeline in Docker. `docker/Dockerfile` builds an image with
+Python 3, PyYAML and the same landscape2 version as CI (`LANDSCAPE2_VERSION`
+in `.github/workflows/deploy-pages.yml`, currently v1.1.0), installed with the
 same installer script. The official image
 (`public.ecr.aws/g6m3a0y9/landscape2`) is not used because it only publishes
 a `latest` tag (currently landscape2 1.0.0), and `scripts/patch_build.py`
 only works on the output of the version used in CI.
 
-Python 3 with PyYAML is still needed on the host for `build_data.py` and
-`patch_build.py`.
+The image's entrypoint, `docker/landscape.sh`, runs on the repository mounted
+at `/landscape`. The Python scripts are not copied into the image, so changes
+to them or to the data take effect without rebuilding it.
 
-1. **Build the image** (once, and again whenever `LANDSCAPE2_VERSION` changes)
+1. **Build the image** (once, and again whenever `LANDSCAPE2_VERSION` or
+   `docker/` changes)
 
-       docker build -t landscape2-local:v1.1.0 --build-arg LANDSCAPE2_VERSION=v1.1.0 docker
+       docker build -t ddi-landscape:v1.1.0 --build-arg LANDSCAPE2_VERSION=v1.1.0 docker
 
-2. **Regenerate the data files**
+2. **Build the landscape** from the repository root
 
-       python3 scripts/build_data.py
+       docker run --rm -v "${PWD}:/landscape" ddi-landscape:v1.1.0
 
-3. **Build the landscape** from the repository root. Delete `build/` first,
-   because `patch_build.py` fails on a build it has already patched.
-
-       docker run --rm -v "${PWD}:/landscape" -w /landscape landscape2-local:v1.1.0 landscape2 build --data-file data.yml --settings-file settings.yml --guide-file guide.yml --games-file games.yml --logos-path logos --output-dir build
-       python3 scripts/patch_build.py
+   This runs the default `build` command, which
+   - regenerates `data.yml`, `guide.yml` and the groups in `settings.yml`
+     (`scripts/build_data.py`),
+   - deletes `build/` and runs `landscape2 build` into it,
+   - patches the result (`scripts/patch_build.py`).
 
    `${PWD}` works in PowerShell and POSIX shells; in `cmd.exe` use `%cd%`.
    Missing item logos are reported as errors in the log but do not stop the
-   build.
+   build. On Linux, add `--user "$(id -u):$(id -g)"` so the generated files
+   are not owned by root.
 
-4. **Serve the landscape**
+3. **Serve the landscape**
 
-       docker run --rm -p 8000:8000 -v "${PWD}/build:/landscape/build:ro" landscape2-local:v1.1.0 landscape2 serve --landscape-dir /landscape/build --addr 0.0.0.0:8000
+       docker run --rm -p 8000:8000 -v "${PWD}:/landscape" ddi-landscape:v1.1.0 serve
 
    The landscape will be available at http://localhost:8000. Stop it with
-   Ctrl+C.
+   Ctrl+C. Use `build-serve` instead of `serve` to build and serve in one go.
+
+Other commands are run as is, e.g. `ddi-landscape:v1.1.0 landscape2 --version`
+or `ddi-landscape:v1.1.0 sh` for a shell. The environment variables
+`SETTINGS_FILE` (default `settings.yml`) and `PORT` (default `8000`) can be set
+with `-e`; when changing `PORT`, change the `-p` mapping too.
 
 The local build is served from the root URL. CI additionally sets the
 GitHub Pages `url` and `base_path` in a temporary `settings.pages.yml`, so
