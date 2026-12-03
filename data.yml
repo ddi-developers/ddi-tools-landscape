@@ -24,11 +24,11 @@ categories:
 
         Designated Member Representative: Wolfgang Zenk-Möltgen
 
-        Scientific Board Member: Wolfgang Zenk-Möltgen
+        Scientific Board Member: Wolfgang Zenk-Möltgen, Oliver Hopt (ex officio)
       extra:
         annotations:
           designated_member_representative: Wolfgang Zenk-Möltgen
-          scientific_board_member: Wolfgang Zenk-Möltgen
+          scientific_board_member: Wolfgang Zenk-Möltgen, Oliver Hopt (ex officio)
     - name: Inter-university Consortium for Political and Social Research (ICPSR)
       homepage_url: https://www.icpsr.umich.edu/
       logo: icpsr.png
@@ -216,15 +216,11 @@ categories:
           scientific_board_member: Darren Bell (elected)
     - name: University of Minnesota, Minnesota Population Center
       homepage_url: http://www.pop.umn.edu/
-      logo: umn-mpc.png
-      description: |
-        Designated Member Representative: Wendy Thomas
-
-        Scientific Board Member: Wendy Thomas (ex officio)
+      logo: mpc.png
+      description: 'Designated Member Representative: Wendy Thomas'
       extra:
         annotations:
           designated_member_representative: Wendy Thomas
-          scientific_board_member: Wendy Thomas (ex officio)
     - name: University of Toronto Scholars Portal
       homepage_url: http://spotdocs.scholarsportal.info/display/sp/Services
       logo: scholars-portal.png
@@ -290,7 +286,7 @@ categories:
           member_representative: Jonathan Bohan
     - name: Data Unchained, LLC
       homepage_url: https://www.linkedin.com/in/dan-gillman-bb3692
-      logo: data-unchained.png
+      logo: person.svg
       description: 'Member Representative: Dan Gillman'
       extra:
         annotations:
@@ -304,7 +300,7 @@ categories:
           member_representative: Grégoire Rey
     - name: French Institute for Demographic Studies (INED)
       homepage_url: https://www.ined.fr/
-      logo: ined.png
+      logo: ined.svg
       description: 'Member Representative: Thibaud Ritzenthaler'
       extra:
         annotations:
@@ -339,7 +335,7 @@ categories:
           member_representative: Franck Cotton
     - name: mStats DS – Data Science and Statistical Software
       homepage_url: http://www.mstats-ds.com/
-      logo: mstats-ds.png
+      logo: mstats-ds.svg
       description: 'Member Representative: Marcel Hebing'
       extra:
         annotations:
