@@ -12,6 +12,7 @@ extra:
   summary_integrations: Web-based; OS independent
   summary_personas: Data managers
   annotations:
+    availability: Available; page last modified in 2007
     institution_name: CSM Program, Univ. of California, Berkeley
     contact_email: sda@berkeley.edu
     ddi_standards: DDI Codebook 2.1
