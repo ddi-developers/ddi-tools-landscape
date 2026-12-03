@@ -29,8 +29,23 @@ require_repo() {
     fi
 }
 
+WORKFLOW=.github/workflows/deploy-pages.yml
+
+# Warn when the image's landscape2 differs from the version CI uses: the
+# post-processing in scripts/patch_build.py only matches that version's output.
+check_version() {
+    [ -f "$WORKFLOW" ] || return 0
+    expected=$(sed -n 's/^ *LANDSCAPE2_VERSION: *v\{0,1\}\([0-9.]*\).*/\1/p' "$WORKFLOW" | head -n 1)
+    actual=$(landscape2 --version | sed -n 's/^landscape2 \([0-9.]*\).*/\1/p')
+    if [ -n "$expected" ] && [ "$expected" != "$actual" ]; then
+        echo "WARNING: this image has landscape2 $actual, but $WORKFLOW uses $expected." >&2
+        echo "WARNING: rebuild the image: docker build -t ddi-landscape --build-arg LANDSCAPE2_VERSION=v$expected docker" >&2
+    fi
+}
+
 build() {
     require_repo
+    check_version
     echo "==> Pre-processing (scripts/build_data.py)"
     python3 scripts/build_data.py
 

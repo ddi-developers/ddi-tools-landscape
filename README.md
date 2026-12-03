@@ -45,7 +45,7 @@ Run these commands from the repository root.
 Instead of installing landscape2 and Python locally (e.g. on Windows), you can
 run the whole pipeline in Docker. `docker/Dockerfile` builds an image with
 Python 3, PyYAML and the same landscape2 version as CI (`LANDSCAPE2_VERSION`
-in `.github/workflows/deploy-pages.yml`, currently v1.1.0), installed with the
+in `.github/workflows/deploy-pages.yml`, currently v1.2.0), installed with the
 same installer script. The official image
 (`public.ecr.aws/g6m3a0y9/landscape2`) is not used because it only publishes
 a `latest` tag (currently landscape2 1.0.0), and `scripts/patch_build.py`
@@ -58,11 +58,16 @@ to them or to the data take effect without rebuilding it.
 1. **Build the image** (once, and again whenever `LANDSCAPE2_VERSION` or
    `docker/` changes)
 
-       docker build -t ddi-landscape:v1.1.0 --build-arg LANDSCAPE2_VERSION=v1.1.0 docker
+       docker build -t ddi-landscape docker
+
+   The landscape2 version is the default of `LANDSCAPE2_VERSION` in
+   `docker/Dockerfile`, which must match the workflow; override it with
+   `--build-arg LANDSCAPE2_VERSION=v1.2.0`. The build command warns if the
+   image's landscape2 version differs from the workflow's.
 
 2. **Build the landscape** from the repository root
 
-       docker run --rm -v "${PWD}:/landscape" ddi-landscape:v1.1.0
+       docker run --rm -v "${PWD}:/landscape" ddi-landscape
 
    This runs the default `build` command, which
    - regenerates `data.yml`, `guide.yml` and the groups in `settings.yml`
@@ -77,19 +82,36 @@ to them or to the data take effect without rebuilding it.
 
 3. **Serve the landscape**
 
-       docker run --rm -p 8000:8000 -v "${PWD}:/landscape" ddi-landscape:v1.1.0 serve
+       docker run --rm -p 8000:8000 -v "${PWD}:/landscape" ddi-landscape serve
 
    The landscape will be available at http://localhost:8000. Stop it with
    Ctrl+C. Use `build-serve` instead of `serve` to build and serve in one go.
 
-Other commands are run as is, e.g. `ddi-landscape:v1.1.0 landscape2 --version`
-or `ddi-landscape:v1.1.0 sh` for a shell. The environment variables
+Other commands are run as is, e.g. `ddi-landscape landscape2 --version`
+or `ddi-landscape sh` for a shell. The environment variables
 `SETTINGS_FILE` (default `settings.yml`) and `PORT` (default `8000`) can be set
 with `-e`; when changing `PORT`, change the `-p` mapping too.
 
 The local build is served from the root URL. CI additionally sets the
 GitHub Pages `url` and `base_path` in a temporary `settings.pages.yml`, so
-the published site differs only in those settings.
+the published site differs only in those settings. The image also has no
+Chrome/Chromium (to keep it small), so landscape2 skips the landscape
+screenshot (`docs/landscape.png` and `.pdf` in the download menu) with a
+warning; CI's runner has Chrome and creates it.
+
+### Using Docker Compose
+
+From the repository root, build the image, build the landscape and serve it at
+http://localhost:8000 with:
+
+    docker compose up --build
+
+Stop it with Ctrl+C. To build the landscape without serving it, run:
+
+    docker compose run --rm landscape build
+
+Set `PORT` to change the serving port, e.g. `PORT=8080 docker compose up --build`
+in POSIX shells or `$env:PORT=8080; docker compose up --build` in PowerShell.
 
 ## Editing data
 

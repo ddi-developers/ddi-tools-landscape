@@ -12,12 +12,17 @@
 # repository mounted at /landscape, so changes to them need no image rebuild.
 #
 # Build (keep the version in sync with the workflow):
-#   docker build -t ddi-landscape:v1.1.0 --build-arg LANDSCAPE2_VERSION=v1.1.0 docker
+#   docker build -t ddi-landscape docker
+# or, for another version:
+#   docker build -t ddi-landscape --build-arg LANDSCAPE2_VERSION=v1.2.0 docker
+# docker/landscape.sh warns when the image's version differs from the
+# workflow's.
 #
 # See README.md ("Building with Docker") for how to run it.
 FROM debian:bookworm-slim
 
-ARG LANDSCAPE2_VERSION=v1.1.0
+# Keep in sync with LANDSCAPE2_VERSION in .github/workflows/deploy-pages.yml.
+ARG LANDSCAPE2_VERSION=v1.2.0
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
