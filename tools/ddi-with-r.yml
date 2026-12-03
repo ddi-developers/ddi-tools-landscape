@@ -3,7 +3,7 @@ subcategory: Metadata Editors
 order: 3
 name: DDI with R
 homepage_url: https://cran.r-project.org/web/packages/DDIwR/index.html
-logo: ddiwr.svg
+logo: tool.svg
 description: R package to create, edit, and validate DDI Codebook 2.6 using R commands.
 license: GPL-3
 extra:

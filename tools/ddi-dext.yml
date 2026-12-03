@@ -3,7 +3,7 @@ subcategory: Converters
 order: 4
 name: DDI DExT
 homepage_url: http://www.docstoc.com/docs/159004579/Quantitative-DExT-project---DExT---UK-Data-Archive
-logo: ddidext.svg
+logo: tool.svg
 description: Tool to import data and DDI metadata from SPSS files with conversion to ASCII
   and re-export to SAS, Stata, and SPSS.
 license: GNU Lesser General Public License (LGPL)

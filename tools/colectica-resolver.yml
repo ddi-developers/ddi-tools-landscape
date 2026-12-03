@@ -3,7 +3,7 @@ subcategory: Identifier Resolution
 order: 1
 name: Colectica Resolver
 homepage_url: http://resolver.colectica.com
-logo: colectica-resolver.svg
+logo: tool.svg
 description: DNS-based resolution service for DDI3 agency identifiers and related metadata.
 license: Freeware
 extra:

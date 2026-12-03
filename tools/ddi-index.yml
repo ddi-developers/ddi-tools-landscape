@@ -3,7 +3,7 @@ subcategory: Search & Indexing
 order: 1
 name: DDI Index
 homepage_url: http://assda.anu.edu.au/ddiindex.html
-logo: ddi-index.svg
+logo: tool.svg
 description: Java/JavaScript application for indexing and searching XML files created in DDI
   format.
 license: Freeware

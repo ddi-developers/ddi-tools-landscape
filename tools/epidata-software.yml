@@ -3,7 +3,7 @@ subcategory: Data Collection & Entry
 order: 1
 name: EpiData Software
 homepage_url: http://www.epidata.dk/
-logo: epidata.svg
+logo: tool.svg
 description: Software package for data definitions, documentation, entry, and analysis based
   on DDI standards.
 license: Open Source / Other (see full license at https://www.epidata.dk/about.htm)
