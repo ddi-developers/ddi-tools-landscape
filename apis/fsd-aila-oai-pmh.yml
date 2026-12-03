@@ -1,0 +1,15 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 2
+name: FSD Aila OAI-PMH
+homepage_url: https://services.fsd.tuni.fi/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: fsd-aila.png
+description: OAI-PMH 2.0 endpoint for harvesting FSD records in DDI Codebook 2.5 and other metadata formats.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting, Repository
+  summary_use_case: Harvest study metadata from the FSD repository
+  summary_personas: Data managers, repository developers, researchers
+  annotations:
+    availability: In production
+    institution_name: Finnish Social Science Data Archive (FSD)
+    ddi_standards: DDI Codebook 2.5

@@ -59,6 +59,7 @@ categories:
   - name: DDI Lifecycle 3.2
   - name: DDI Lifecycle 3.3
   - name: DDI-CDI
+  - name: Vocabulary Services & Resources
 - name: DDI Profiles
   subcategories:
   - name: Profile Tooling

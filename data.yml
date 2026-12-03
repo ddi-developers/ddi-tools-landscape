@@ -101,7 +101,7 @@ categories:
           scientific_board_member: Simon Hodson (elected)
     - name: Consortium of Social Science Data Archives (CESSDA)
       homepage_url: http://cessda.net/
-      logo: cessda.svg
+      logo: cessda.png
       description: |
         Designated Member Representative: Bonnie Wolff-Boenisch
 
@@ -616,6 +616,22 @@ categories:
       - DDI Standards / DDI Lifecycle 3.1
       - DDI Standards / DDI Lifecycle 3.2
       - DDI Standards / DDI Lifecycle 3.3
+    - name: CESSDA Metadata Validator (CMV)
+      homepage_url: https://cmv.cessda.eu/
+      logo: cessda-mv.svg
+      description: |
+        Validate DDI metadata records against DDI Profiles, including profiles for compatibility with the CESSDA Data Catalogue and European Question Bank.
+
+        Availability: In production
+
+        Institution Name: CESSDA
+      extra:
+        summary_tags: DDI, Metadata, Validation, Profiles
+        summary_use_case: Validate DDI metadata against profile rules
+        summary_personas: Data managers, metadata editors, archivists
+        annotations:
+          availability: In production
+          institution_name: CESSDA
 - name: Survey & Data Collection Tools
   subcategories:
   - name: Questionnaire Editors
@@ -1723,7 +1739,48 @@ categories:
   - name: DDI Codebook 2.1
     items: []
   - name: DDI Codebook 2.5
-    items: []
+    items:
+    - name: CESSDA Data Catalogue
+      homepage_url: https://datacatalogue.cessda.eu/
+      logo: cessda-dc.png
+      description: |
+        Search and discover social science data collections from CESSDA Service Providers across Europe.
+
+        Availability: In production
+
+        Institution Name: CESSDA
+
+        DDI Standards: DDI Codebook 2.5, DDI Lifecycle 3.2, DDI Lifecycle 3.3
+      extra:
+        summary_tags: DDI, Catalogue, Discovery, Aggregator
+        summary_use_case: Data discovery
+        summary_personas: Researchers, data managers, archivists
+        annotations:
+          availability: In production
+          institution_name: CESSDA
+          ddi_standards: DDI Codebook 2.5, DDI Lifecycle 3.2, DDI Lifecycle 3.3
+      second_path:
+      - DDI Portals / DDI Lifecycle 3.2
+      - DDI Portals / DDI Lifecycle 3.3
+    - name: Aila Data Service
+      homepage_url: https://services.fsd.tuni.fi/catalogue/index?lang=en&study_language=en
+      logo: fsd-aila.png
+      description: |
+        Browse and discover social science datasets archived by FSD. Some datasets are openly downloadable; access to others requires registration and acceptance of their terms.
+
+        Availability: In production
+
+        Institution Name: Finnish Social Science Data Archive (FSD)
+
+        DDI Standards: DDI Codebook 2.5
+      extra:
+        summary_tags: DDI, Catalogue, Discovery, Data Archive
+        summary_use_case: Find and access research datasets archived at FSD
+        summary_personas: Researchers, students, teachers, data managers
+        annotations:
+          availability: In production
+          institution_name: Finnish Social Science Data Archive (FSD)
+          ddi_standards: DDI Codebook 2.5
   - name: DDI Codebook 2.6
     items: []
   - name: DDI Lifecycle 3.0
@@ -1754,8 +1811,63 @@ categories:
       second_path:
       - DDI Portals / DDI Lifecycle 3.1
       - DDI Portals / DDI Lifecycle 3.2
+    - name: CESSDA European Question Bank (EQB)
+      homepage_url: https://eqb.cessda.eu/
+      logo: cessda-eqb.png
+      description: |
+        Search, compare, and download multilingual survey questions and related study metadata from European archives.
+
+        Availability: In development
+
+        Institution Name: CESSDA
+
+        DDI Standards: DDI Lifecycle 3.2, DDI Lifecycle 3.3, DDI Codebook
+      extra:
+        summary_tags: DDI, Question Bank, Survey Questions, Discovery
+        summary_use_case: Find and compare survey questions across countries and languages
+        summary_personas: Researchers, questionnaire designers, survey methodologists
+        annotations:
+          availability: In development
+          institution_name: CESSDA
+          ddi_standards: DDI Lifecycle 3.2, DDI Lifecycle 3.3, DDI Codebook
+      second_path:
+      - DDI Portals / DDI Lifecycle 3.2
   - name: DDI-CDI
     items: []
+  - name: Vocabulary Services & Resources
+    items:
+    - name: CESSDA Vocabulary Service (CVS)
+      homepage_url: https://vocabularies.cessda.eu/
+      logo: cessda-vs.png
+      description: |
+        Discover, browse, and download CESSDA controlled vocabularies in a variety of languages.
+
+        Availability: In production
+
+        Institution Name: CESSDA
+      extra:
+        summary_tags: DDI, Vocabulary, Controlled Vocabulary, Multilingual
+        summary_use_case: Controlled vocabulary discovery
+        summary_personas: Researchers, data managers, archivists
+        annotations:
+          availability: In production
+          institution_name: CESSDA
+    - name: European Language Social Science Thesaurus (ELSST)
+      homepage_url: https://elsst.cessda.eu/
+      logo: cessda-elsst.png
+      description: |
+        A multilingual social science thesaurus used for data discovery across CESSDA and its national Service Providers.
+
+        Availability: In production
+
+        Institution Name: CESSDA
+      extra:
+        summary_tags: DDI, Thesaurus, Vocabulary, Multilingual
+        summary_use_case: Data discovery
+        summary_personas: Researchers, data managers, archivists
+        annotations:
+          availability: In production
+          institution_name: CESSDA
 - name: DDI Profiles
   subcategories:
   - name: Profile Tooling
@@ -1901,7 +2013,45 @@ categories:
   - name: DDI Codebook 2.1
     items: []
   - name: DDI Codebook 2.5
-    items: []
+    items:
+    - name: CESSDA Data Catalogue OAI-PMH API
+      homepage_url: https://datacatalogue.cessda.eu/oai-pmh/v0/oai?verb=Identify
+      logo: cessda-dc.png
+      description: |
+        OAI-PMH 2.0 endpoint for harvesting CESSDA Data Catalogue records as DDI Codebook 2.5, Dublin Core, or DataCite.
+
+        Availability: In production
+
+        Institution Name: CESSDA
+
+        DDI Standards: DDI Codebook 2.5
+      extra:
+        summary_tags: DDI, OAI-PMH, Harvesting, Catalogue
+        summary_use_case: Harvest study metadata from the CESSDA Data Catalogue
+        summary_personas: Data managers, repository developers, researchers
+        annotations:
+          availability: In production
+          institution_name: CESSDA
+          ddi_standards: DDI Codebook 2.5
+    - name: FSD Aila OAI-PMH API
+      homepage_url: https://services.fsd.tuni.fi/v0/oai?verb=Identify
+      logo: fsd-aila.png
+      description: |
+        OAI-PMH 2.0 endpoint for harvesting FSD records in DDI Codebook 2.5 and other metadata formats.
+
+        Availability: In production
+
+        Institution Name: Finnish Social Science Data Archive (FSD)
+
+        DDI Standards: DDI Codebook 2.5
+      extra:
+        summary_tags: DDI, OAI-PMH, Harvesting, Repository
+        summary_use_case: Harvest study metadata from the FSD repository
+        summary_personas: Data managers, repository developers, researchers
+        annotations:
+          availability: In production
+          institution_name: Finnish Social Science Data Archive (FSD)
+          ddi_standards: DDI Codebook 2.5
   - name: DDI Codebook 2.6
     items: []
   - name: DDI Lifecycle 3.0

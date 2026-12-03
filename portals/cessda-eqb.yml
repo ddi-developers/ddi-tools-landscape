@@ -1,0 +1,17 @@
+category: DDI Portals
+subcategory: DDI Lifecycle 3.3
+order: 2
+name: CESSDA European Question Bank (EQB)
+homepage_url: https://eqb.cessda.eu/
+logo: cessda-eqb.png
+description: Search, compare, and download multilingual survey questions and related study metadata from European archives.
+extra:
+  summary_tags: DDI, Question Bank, Survey Questions, Discovery
+  summary_use_case: Find and compare survey questions across countries and languages
+  summary_personas: Researchers, questionnaire designers, survey methodologists
+  annotations:
+    availability: In development
+    institution_name: CESSDA
+    ddi_standards: DDI Lifecycle 3.2, DDI Lifecycle 3.3, DDI Codebook
+second_path:
+  - DDI Portals / DDI Lifecycle 3.2

@@ -1,0 +1,14 @@
+category: DDI Authoring & Design
+subcategory: Data Documentation
+order: 2
+name: CESSDA Metadata Validator (CMV)
+homepage_url: https://cmv.cessda.eu/
+logo: cessda-mv.svg
+description: Validate DDI metadata records against DDI Profiles, including profiles for compatibility with the CESSDA Data Catalogue and European Question Bank.
+extra:
+  summary_tags: DDI, Metadata, Validation, Profiles
+  summary_use_case: Validate DDI metadata against profile rules
+  summary_personas: Data managers, metadata editors, archivists
+  annotations:
+    availability: In production
+    institution_name: CESSDA
