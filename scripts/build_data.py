@@ -207,7 +207,7 @@ def write_groups(groups: list) -> None:
     """Replace (or append) the marker-delimited groups block in settings.yml,
     leaving the rest of the hand-edited file untouched."""
     path = ROOT / "settings.yml"
-    text = path.read_text()
+    text = path.read_text(encoding="utf-8")
     block = (
         f"{GROUPS_BEGIN}\n{GROUPS_NOTE}"
         + yaml.dump({"groups": groups}, sort_keys=False, allow_unicode=True)
@@ -219,14 +219,14 @@ def write_groups(groups: list) -> None:
         text = before + block + after
     else:
         text = text.rstrip("\n") + "\n\n" + block
-    path.write_text(text)
+    path.write_text(text, encoding="utf-8", newline="\n")
 
 
 def main() -> None:
-    structure = yaml.safe_load((ROOT / "structure.yml").read_text())
+    structure = yaml.safe_load((ROOT / "structure.yml").read_text(encoding="utf-8"))
 
     tool_files = sorted(p for d in ITEM_DIRS for p in (ROOT / d).glob("*.yml"))
-    tools = [yaml.safe_load(p.read_text()) for p in tool_files]
+    tools = [yaml.safe_load(p.read_text(encoding="utf-8")) for p in tool_files]
     items_by_dir = {d: [] for d in ITEM_DIRS}
     source_dir = {}
     for tool, path in zip(tools, tool_files):
@@ -294,7 +294,7 @@ def main() -> None:
                         else description
                     )
 
-    with (ROOT / "data.yml").open("w") as f:
+    with (ROOT / "data.yml").open("w", encoding="utf-8", newline="\n") as f:
         f.write(HEADER + "\n")
         yaml.dump(
             {"categories": categories},
@@ -305,7 +305,7 @@ def main() -> None:
             width=88,
         )
 
-    with (ROOT / "guide.yml").open("w") as f:
+    with (ROOT / "guide.yml").open("w", encoding="utf-8", newline="\n") as f:
         f.write(GUIDE_HEADER + "\n")
         yaml.dump(
             guide,
