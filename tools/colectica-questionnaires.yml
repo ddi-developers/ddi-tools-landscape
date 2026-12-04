@@ -3,23 +3,22 @@ subcategory: Questionnaire Design
 order: 2
 name: Colectica Questionnaires
 homepage_url: https://www.colectica.com/software/questionnaires/
-logo: colectica-questionnaires.png
-description: Survey specification creator with multi-format publishing and question bank integration.
-repo_url: https://github.com/Colectica/Questionnaires
+logo: colectica.png
+description: Desktop application for designing surveys, with questions, routing logic, and exports to PDF and DDI Lifecycle.
 license: Commercial
 extra:
   summary_tags: DDI, Questionnaire, Designer, Commercial
-  summary_use_case: Survey specification creator with publishing to PDF, paper, DDI, and Blaise
-    source code.
-  summary_integrations: Works with Colectica Repository; Win32, Win64
+  summary_use_case: Design surveys on a visual canvas; export a specification PDF, a paper
+    form PDF, or DDI Lifecycle 3.3. The Blaise edition also generates Blaise 5 source code.
+  summary_integrations: Colectica Repository; Blaise 5; Windows
   summary_personas: Survey designers
   annotations:
     availability: In production
     institution_name: Colectica
     institution_url: http://www.colectica.com/
-    authors: Jeremy Iverson, Dan Smith
+    authors: Colectica
     contact_email: support@colectica.com
-    latest_version: '5.4'
+    latest_version: '8.0'
     ddi_standards: DDI Lifecycle 3.2, 3.3
 second_path:
 - DDI Standards / DDI Lifecycle 3.2

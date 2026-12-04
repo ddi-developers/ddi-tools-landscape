@@ -83,8 +83,9 @@ categories:
       - **[DDI with R](https://cran.r-project.org/web/packages/DDIwR/index.html)**: R package to create, edit, and validate DDI Codebook 2.6 using R commands.
   - subcategory: Data Documentation
     content: |
-      - **[Colectica for Excel](https://www.colectica.com/software/colecticaforexcel/)**: Free tool to document spreadsheet data using the DDI standard.
+      - **[Colectica for Excel](https://www.colectica.com/software/colecticaforexcel/)**: Microsoft Excel add-in for documenting spreadsheet data and exporting the documentation as DDI Lifecycle.
       - **[CESSDA Metadata Validator (CMV)](https://cmv.cessda.eu/)**: Validate DDI metadata records against DDI Profiles, including profiles for compatibility with the CESSDA Data Catalogue and European Question Bank.
+      - **[Colectica Datasets](https://www.colectica.com/datasets/)**: Desktop application for opening statistical data files, describing their variables, and exporting data dictionaries and DDI metadata.
 - category: Survey & Data Collection Tools
   subcategories:
   - subcategory: Questionnaire Editors
@@ -97,8 +98,8 @@ categories:
     content: |
       Visual tooling to design questionnaire specifications and generate outputs across multiple modes (web, paper, interviewer). These tools frequently integrate with repositories or generators to produce DDI, PDF, and runtime artifacts.
 
-      - **[Colectica Designer](http://www.colectica.com/products/designer/)**: Visual DDI metadata editor and survey questionnaire designer.
-      - **[Colectica Questionnaires](https://www.colectica.com/software/questionnaires/)**: Survey specification creator with multi-format publishing and question bank integration.
+      - **[Colectica Designer](https://www.colectica.com/software/designer/)**: Desktop application for documenting studies, datasets, and data collection instruments in DDI Lifecycle.
+      - **[Colectica Questionnaires](https://www.colectica.com/software/questionnaires/)**: Desktop application for designing surveys, with questions, routing logic, and exports to PDF and DDI Lifecycle.
       - **[Pogues](https://github.com/InseeFr/Pogues)**: Questionnaire design visual tool producing DDI descriptions, integrated with Eno.
       - **[QDDT](https://github.com/DASISH/qddt-client/wiki)**: Interactive, dynamic web-based tool for questionnaire design and documentation.
       - **[queXML](https://quexml.acspri.org.au)**: Simple XML schema for designing questionnaires, compatible with DDI.
@@ -127,8 +128,8 @@ categories:
     content: |
       - **[Microdata Cataloging Tool (NADA)](https://nada.ihsn.org/)**: Web-based cataloging system for researchers to browse, search, compare, and download census or survey information.
       - **[CED2AR](https://github.com/ncrncornell/ced2ar)**: Lightweight DDI 2.5 repository for data documentation and access.
-      - **[Colectica Portal](http://www.colectica.com/products/web/)**: Web application for data and metadata publication and discovery.
-      - **[Colectica Repository](http://www.colectica.com/products/repository/)**: Centralised storage system for managing DDI data resources, collaborative workflows, and version control.
+      - **[Colectica Portal](https://www.colectica.com/software/portal/)**: Web application for browsing and searching the DDI metadata published to a Colectica Repository.
+      - **[Colectica Repository](https://www.colectica.com/software/repository/)**: Server for storing and versioning DDI Lifecycle metadata, with a REST API used by client applications.
       - **[Kuha2](https://kuha2.readthedocs.io/en/latest/)**: Open-source metadata server suite for storing social science research metadata and serving it through OAI-PMH and other protocols.
   - subcategory: Identifier Resolution
     content: |
@@ -182,9 +183,6 @@ categories:
       - **[GSIM DDI Profiles](https://statswiki.unece.org/spaces/gsim/pages/97356545/DDI+Profiles)**: BTO Profile - The first profile is "Basic Technical Objects" (BTO). There are a small set of technical objects that are used in DDI to support identification, referencing, dates, external controlled vocabularies, string content, and the basic features of ISO/IEC 11179-5 (Name, Label, Description). This profile provides guidance for the best practice usage of these technical objects to support interoperability. In particular it identifies those objects which should be considered interoperable and applied in a consistent manner, and those that contain primarily local information. Variable Profile- This profile covers those DDI objects required to support the Variable, Population and Concept objects in GSIM. Represented Variable Profile - This profile covers those DDI objects required to support the Represented Variable, Enumerated Value Domain, Described Value Domain and Unit of Measure objects in GSIM. Questionnaire Profile - This is the definition of a 3.2 DDI profile for business questionnaire - test version. This profile includes all the objects, schemes and 'packaging' information needed to create a complete questionnaire, including Questions, Question Groups and Blocks, Statements, Interviewer Instructions, Controls and Instrument. Codelist Profile - This profile covers those DDI objects required to support Code Lists and Category Sets in GSIM.
 - category: DDI Examples
   subcategories:
-  - subcategory: DDI Lifecycle 3.1
-    content: |
-      - **[Colectica DDI Examples](https://github.com/Colectica/ddi-examples/tree/master)**: The Data Documentation Initiative (DDI) is an effort to create an international standard for describing social science and statistical data. The DDI 3 metadata specification covers the entire data lifecycle, and Colectica allows a user to automatically capture this valuable information automatically.
   - subcategory: DDI Lifecycle 3.3
     content: |
       - **[DDI Alliance Examples Collection](https://ddialliance.org/markup-examples)**: Example collection on the DDI Alliance website

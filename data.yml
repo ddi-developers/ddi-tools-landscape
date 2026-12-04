@@ -542,7 +542,7 @@ categories:
       homepage_url: https://www.colectica.com/software/colecticaforexcel/
       logo: colectica.png
       description: |
-        Free tool to document spreadsheet data using the DDI standard.
+        Microsoft Excel add-in for documenting spreadsheet data and exporting the documentation as DDI Lifecycle.
 
         Availability: In production
 
@@ -550,31 +550,27 @@ categories:
 
         Institution URL: http://www.colectica.com/
 
-        Authors: Jeremy Iverson, Dan Smith
+        Authors: Colectica
 
         Contact Email: support@colectica.com
 
-        Latest Version: 4.1
-
-        Support: Free, for limited time
+        Latest Version: 8.0
 
         DDI Standards: DDI Lifecycle 3.1, 3.2, 3.3
-      repo_url: https://github.com/Colectica/Excel
-      license: Freeware
+      license: Freeware (Standard Edition); Commercial (Professional Edition)
       extra:
-        summary_tags: DDI, Excel, Documentation, Freeware
-        summary_use_case: Document variables, code lists, and datasets directly from Excel;
-          import Stata/SPSS and export DDI-Lifecycle.
-        summary_integrations: Microsoft Excel 2007, 2010, 2013; Win32
+        summary_tags: DDI, Excel, Documentation, Freeware, Commercial
+        summary_use_case: Document workbook columns and code lists in Excel; import SAS, SPSS,
+          and Stata files; export DDI Lifecycle and PDF documentation.
+        summary_integrations: Microsoft Excel; Windows
         summary_personas: Data managers, researchers
         annotations:
           availability: In production
           institution_name: Colectica
           institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
+          authors: Colectica
           contact_email: support@colectica.com
-          latest_version: '4.1'
-          support: Free, for limited time
+          latest_version: '8.0'
           ddi_standards: DDI Lifecycle 3.1, 3.2, 3.3
       second_path:
       - DDI Standards / DDI Lifecycle 3.1
@@ -596,6 +592,42 @@ categories:
         annotations:
           availability: In production
           institution_name: CESSDA
+    - name: Colectica Datasets
+      homepage_url: https://www.colectica.com/datasets/
+      logo: colectica.png
+      description: |
+        Desktop application for opening statistical data files, describing their variables, and exporting data dictionaries and DDI metadata.
+
+        Availability: In production
+
+        Institution Name: Colectica
+
+        Institution URL: http://www.colectica.com/
+
+        Authors: Colectica
+
+        Contact Email: support@colectica.com
+
+        DDI Standards: DDI Codebook 2.5, 2.6; DDI Lifecycle 3.3
+      license: Freeware (Personal Edition); Commercial (Professional and Enterprise Editions)
+      extra:
+        summary_tags: DDI, Data Documentation, Data Dictionary, Desktop, Freeware, Commercial
+        summary_use_case: Open SPSS, Stata, SAS, R, CSV, and Parquet files; describe variables;
+          run curation checks; export data dictionaries, DDI, and other metadata formats.
+        summary_integrations: Exports DataCite, DCAT, Schema.org, Dublin Core, and BagIt packages;
+          Windows, macOS, Linux
+        summary_personas: Researchers, data managers, data curators
+        annotations:
+          availability: In production
+          institution_name: Colectica
+          institution_url: http://www.colectica.com/
+          authors: Colectica
+          contact_email: support@colectica.com
+          ddi_standards: DDI Codebook 2.5, 2.6; DDI Lifecycle 3.3
+      second_path:
+      - DDI Standards / DDI Codebook 2.5
+      - DDI Standards / DDI Codebook 2.6
+      - DDI Standards / DDI Lifecycle 3.3
 - name: Survey & Data Collection Tools
   subcategories:
   - name: Questionnaire Editors
@@ -691,10 +723,10 @@ categories:
   - name: Questionnaire Design
     items:
     - name: Colectica Designer
-      homepage_url: http://www.colectica.com/products/designer/
-      logo: colectica-designer.png
+      homepage_url: https://www.colectica.com/software/designer/
+      logo: colectica.png
       description: |
-        Visual DDI metadata editor and survey questionnaire designer.
+        Desktop application for documenting studies, datasets, and data collection instruments in DDI Lifecycle.
 
         Availability: In production
 
@@ -702,31 +734,28 @@ categories:
 
         Institution URL: http://www.colectica.com/
 
-        Authors: Jeremy Iverson, Dan Smith
+        Authors: Colectica
 
         Contact Email: support@colectica.com
 
-        Latest Version: 3.0.1932
-
-        Support: Free, for limited time
+        Latest Version: 8.0
 
         DDI Standards: DDI Codebook 2.0, 2.1, 2.5; DDI Lifecycle 3.1, 3.2, 3.3
-      repo_url: https://github.com/Colectica/Designer
       license: Commercial
       extra:
         summary_tags: DDI, Editor, Questionnaire Designer, Commercial
-        summary_use_case: Visual DDI metadata editor and survey questionnaire designer; integrates
-          with Colectica Repository.
-        summary_integrations: Works with Colectica Repository; Win32
+        summary_use_case: Document studies, datasets, and questionnaires; import SAS, SPSS,
+          Stata, Excel, and CSV data; export DDI and PDF or HTML documentation.
+        summary_integrations: Colectica Repository; imports Blaise, CASES, IBM SPSS Dimensions,
+          queXML, and REDCap instruments; Windows
         summary_personas: Survey designers, data managers
         annotations:
           availability: In production
           institution_name: Colectica
           institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
+          authors: Colectica
           contact_email: support@colectica.com
-          latest_version: 3.0.1932
-          support: Free, for limited time
+          latest_version: '8.0'
           ddi_standards: DDI Codebook 2.0, 2.1, 2.5; DDI Lifecycle 3.1, 3.2, 3.3
       second_path:
       - DDI Standards / DDI Codebook 2.0
@@ -737,9 +766,9 @@ categories:
       - DDI Standards / DDI Lifecycle 3.3
     - name: Colectica Questionnaires
       homepage_url: https://www.colectica.com/software/questionnaires/
-      logo: colectica-questionnaires.png
+      logo: colectica.png
       description: |
-        Survey specification creator with multi-format publishing and question bank integration.
+        Desktop application for designing surveys, with questions, routing logic, and exports to PDF and DDI Lifecycle.
 
         Availability: In production
 
@@ -747,28 +776,28 @@ categories:
 
         Institution URL: http://www.colectica.com/
 
-        Authors: Jeremy Iverson, Dan Smith
+        Authors: Colectica
 
         Contact Email: support@colectica.com
 
-        Latest Version: 5.4
+        Latest Version: 8.0
 
         DDI Standards: DDI Lifecycle 3.2, 3.3
-      repo_url: https://github.com/Colectica/Questionnaires
       license: Commercial
       extra:
         summary_tags: DDI, Questionnaire, Designer, Commercial
-        summary_use_case: Survey specification creator with publishing to PDF, paper, DDI,
-          and Blaise source code.
-        summary_integrations: Works with Colectica Repository; Win32, Win64
+        summary_use_case: Design surveys on a visual canvas; export a specification PDF, a
+          paper form PDF, or DDI Lifecycle 3.3. The Blaise edition also generates Blaise 5
+          source code.
+        summary_integrations: Colectica Repository; Blaise 5; Windows
         summary_personas: Survey designers
         annotations:
           availability: In production
           institution_name: Colectica
           institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
+          authors: Colectica
           contact_email: support@colectica.com
-          latest_version: '5.4'
+          latest_version: '8.0'
           ddi_standards: DDI Lifecycle 3.2, 3.3
       second_path:
       - DDI Standards / DDI Lifecycle 3.2
@@ -1073,10 +1102,10 @@ categories:
       second_path:
       - DDI Standards / DDI Codebook 2.5
     - name: Colectica Portal
-      homepage_url: http://www.colectica.com/products/web/
-      logo: colectica-portal.png
+      homepage_url: https://www.colectica.com/software/portal/
+      logo: colectica.png
       description: |
-        Web application for data and metadata publication and discovery.
+        Web application for browsing and searching the DDI metadata published to a Colectica Repository.
 
         Availability: In production
 
@@ -1084,35 +1113,37 @@ categories:
 
         Institution URL: http://www.colectica.com/
 
-        Authors: Jeremy Iverson, Dan Smith
+        Authors: Colectica
 
         Contact Email: support@colectica.com
 
+        Latest Version: 8.0
+
         DDI Standards: DDI Lifecycle 3.1, 3.2, 3.3
-      repo_url: https://github.com/Colectica/Portal
       license: Commercial
       extra:
         summary_tags: DDI, Portal, Web, Commercial
-        summary_use_case: Publication and discovery of data and metadata, powered by Colectica
+        summary_use_case: Browse, search, and explore datasets and metadata stored in Colectica
           Repository.
-        summary_integrations: Works with Colectica Repository
+        summary_integrations: Distributed with Colectica Repository; Windows or Linux server
         summary_personas: Data publishers, researchers
         annotations:
           availability: In production
           institution_name: Colectica
           institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
+          authors: Colectica
           contact_email: support@colectica.com
+          latest_version: '8.0'
           ddi_standards: DDI Lifecycle 3.1, 3.2, 3.3
       second_path:
       - DDI Standards / DDI Lifecycle 3.1
       - DDI Standards / DDI Lifecycle 3.2
       - DDI Standards / DDI Lifecycle 3.3
     - name: Colectica Repository
-      homepage_url: http://www.colectica.com/products/repository/
-      logo: colectica-repository.png
+      homepage_url: https://www.colectica.com/software/repository/
+      logo: colectica.png
       description: |
-        Centralised storage system for managing DDI data resources, collaborative workflows, and version control.
+        Server for storing and versioning DDI Lifecycle metadata, with a REST API used by client applications.
 
         Availability: In production
 
@@ -1120,29 +1151,30 @@ categories:
 
         Institution URL: http://www.colectica.com/
 
-        Authors: Jeremy Iverson, Dan Smith
+        Authors: Colectica
 
         Contact Email: support@colectica.com
 
-        Latest Version: 3.0.1932
+        Latest Version: 8.0
 
         Support: For-fee
 
         DDI Standards: DDI Lifecycle 3.1, 3.2, 3.3
-      repo_url: https://github.com/Colectica/Repository
       license: Commercial
       extra:
         summary_tags: DDI, Repository, Index, Store, Commercial
-        summary_use_case: Centralised storage for DDI data resources and collaborative workflows.
-        summary_integrations: Works with Colectica Designer, Portal, Questionnaires; Win32
+        summary_use_case: Centralized, versioned storage of DDI metadata shared by multiple
+          users and applications.
+        summary_integrations: Colectica Designer, Questionnaires, Portal, and SDK; REST API;
+          SQL Server or PostgreSQL; Windows or Linux server
         summary_personas: Data managers, archivists
         annotations:
           availability: In production
           institution_name: Colectica
           institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson, Dan Smith
+          authors: Colectica
           contact_email: support@colectica.com
-          latest_version: 3.0.1932
+          latest_version: '8.0'
           support: For-fee
           ddi_standards: DDI Lifecycle 3.1, 3.2, 3.3
       second_path:
@@ -1979,29 +2011,7 @@ categories:
   - name: DDI Lifecycle 3.0
     items: []
   - name: DDI Lifecycle 3.1
-    items:
-    - name: Colectica DDI Examples
-      homepage_url: https://github.com/Colectica/ddi-examples/tree/master
-      logo: colectica.png
-      description: |
-        The Data Documentation Initiative (DDI) is an effort to create an international standard for describing social science and statistical data. The DDI 3 metadata specification covers the entire data lifecycle, and Colectica allows a user to automatically capture this valuable information automatically.
-
-        Institution Name: Colectica
-
-        Institution URL: http://www.colectica.com/
-
-        Authors: Jeremy Iverson
-
-        DDI Standards: DDI Lifecycle 3.1
-      repo_url: https://github.com/Colectica/ddi-examples/tree/master
-      extra:
-        summary_tags: DDI Examples
-        summary_personas: Data managers, Developers
-        annotations:
-          institution_name: Colectica
-          institution_url: http://www.colectica.com/
-          authors: Jeremy Iverson
-          ddi_standards: DDI Lifecycle 3.1
+    items: []
   - name: DDI Lifecycle 3.2
     items: []
   - name: DDI Lifecycle 3.3

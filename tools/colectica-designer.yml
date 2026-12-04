@@ -2,25 +2,24 @@ category: Survey & Data Collection Tools
 subcategory: Questionnaire Design
 order: 1
 name: Colectica Designer
-homepage_url: http://www.colectica.com/products/designer/
-logo: colectica-designer.png
-description: Visual DDI metadata editor and survey questionnaire designer.
-repo_url: https://github.com/Colectica/Designer
+homepage_url: https://www.colectica.com/software/designer/
+logo: colectica.png
+description: Desktop application for documenting studies, datasets, and data collection instruments in DDI Lifecycle.
 license: Commercial
 extra:
   summary_tags: DDI, Editor, Questionnaire Designer, Commercial
-  summary_use_case: Visual DDI metadata editor and survey questionnaire designer; integrates
-    with Colectica Repository.
-  summary_integrations: Works with Colectica Repository; Win32
+  summary_use_case: Document studies, datasets, and questionnaires; import SAS, SPSS, Stata,
+    Excel, and CSV data; export DDI and PDF or HTML documentation.
+  summary_integrations: Colectica Repository; imports Blaise, CASES, IBM SPSS Dimensions,
+    queXML, and REDCap instruments; Windows
   summary_personas: Survey designers, data managers
   annotations:
     availability: In production
     institution_name: Colectica
     institution_url: http://www.colectica.com/
-    authors: Jeremy Iverson, Dan Smith
+    authors: Colectica
     contact_email: support@colectica.com
-    latest_version: 3.0.1932
-    support: Free, for limited time
+    latest_version: '8.0'
     ddi_standards: DDI Codebook 2.0, 2.1, 2.5; DDI Lifecycle 3.1, 3.2, 3.3
 second_path:
 - DDI Standards / DDI Codebook 2.0

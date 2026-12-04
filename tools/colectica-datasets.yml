@@ -1,0 +1,26 @@
+category: DDI Authoring & Design
+subcategory: Data Documentation
+order: 3
+name: Colectica Datasets
+homepage_url: https://www.colectica.com/datasets/
+logo: colectica.png
+description: Desktop application for opening statistical data files, describing their variables, and exporting data dictionaries and DDI metadata.
+license: Freeware (Personal Edition); Commercial (Professional and Enterprise Editions)
+extra:
+  summary_tags: DDI, Data Documentation, Data Dictionary, Desktop, Freeware, Commercial
+  summary_use_case: Open SPSS, Stata, SAS, R, CSV, and Parquet files; describe variables;
+    run curation checks; export data dictionaries, DDI, and other metadata formats.
+  summary_integrations: Exports DataCite, DCAT, Schema.org, Dublin Core, and BagIt packages;
+    Windows, macOS, Linux
+  summary_personas: Researchers, data managers, data curators
+  annotations:
+    availability: In production
+    institution_name: Colectica
+    institution_url: http://www.colectica.com/
+    authors: Colectica
+    contact_email: support@colectica.com
+    ddi_standards: DDI Codebook 2.5, 2.6; DDI Lifecycle 3.3
+second_path:
+- DDI Standards / DDI Codebook 2.5
+- DDI Standards / DDI Codebook 2.6
+- DDI Standards / DDI Lifecycle 3.3
