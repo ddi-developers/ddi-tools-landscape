@@ -473,6 +473,41 @@ categories:
       - DDI Standards / DDI Lifecycle 3.2
   - name: Metadata Editors
     items:
+    - name: DDI Codebook Studio
+      homepage_url: https://ddi-metadata-builder.github.io/
+      logo: ddi-codebook-studio.png
+      description: |
+        DDI Codebook Studio is a free, browser-based DDI metadata editor and XML generator for research data documentation. Researchers, data managers, and research data infrastructure professionals can create, edit, structurally validate, and export DDI-Codebook 2.6 metadata locally in their browser.
+
+        Availability: In production
+
+        Institution Name: DIW Berlin
+
+        Authors: Xiaoyao Han
+
+        Contact Email: xhan@diw.de
+
+        Latest Version: 1.0.0
+
+        DDI Standards: DDI Codebook 2.6
+      repo-url: https://github.com/DDI-Metadata-Builder/ddi-metadata-builder.github.io
+      license: MIT License
+      extra:
+        summary_tags: DDI, Editor, Open Source
+        summary_use_case: Data documentation in accordance with the international metadata
+          standard for codebooks.
+        summary_integrations: HTML, Javascript, Web-based
+        summary_personas: Data managers, researchers
+        annotations:
+          availability: In production
+          institution_name: DIW Berlin
+          authors: Xiaoyao Han
+          contact_email: xhan@diw.de
+          latest_version: 1.0.0
+          ddi_standards: DDI Codebook 2.6
+      second_path:
+      - DDI Authoring & Design / Data Documentation
+      - DDI Standards / DDI Codebook 2.6
     - name: DdiEditor
       homepage_url: http://code.google.com/p/ddieditor/
       logo: tool.svg
@@ -536,6 +571,37 @@ categories:
           ddi_standards: DDI Codebook 2.6
       second_path:
       - DDI Standards / DDI Codebook 2.6
+    - name: Nectar Publisher
+      homepage_url: https://ddi-developers.github.io/nectar-publisher
+      logo: nectar-publisher.svg
+      description: |
+        Nectar Publisher is a free, browser-based tool for documenting tabular datasets. Users import a CSV/TSV, Excel/ODS, SPSS, Stata or SAS file, describe its variables, and export machine-actionable metadata as DDI-Codebook 2.5 XML, DDI-Lifecycle 3.3 XML or DDI-CDI JSON-LD, along with human-readable codebooks in Markdown or HTML. All processing runs locally in the browser, so data never leaves the user's machine.
+
+        Availability: In development
+
+        Institution Name: DDI Developers community
+
+        Authors: Olof Olsson, Oliver Hopt, and contributors
+
+        DDI Standards: DDI Codebook 2.5; DDI Lifecycle 3.3; DDI-CDI
+      repo_url: https://github.com/ddi-developers/nectar-publisher
+      license: MIT License
+      extra:
+        summary_tags: DDI, Editor, Converter, Codebook, Open Source
+        summary_use_case: Document tabular datasets and their variables and generate DDI metadata
+          and codebooks from them.
+        summary_integrations: Vue, JavaScript, WebR (DDIwR), Web-based; works offline
+        summary_personas: Data managers, researchers
+        annotations:
+          availability: In development
+          institution_name: DDI Developers community
+          authors: Olof Olsson, Oliver Hopt, and contributors
+          ddi_standards: DDI Codebook 2.5; DDI Lifecycle 3.3; DDI-CDI
+      second_path:
+      - DDI Transformation & Processing / Converters
+      - DDI Standards / DDI Codebook 2.5
+      - DDI Standards / DDI Lifecycle 3.3
+      - DDI Standards / DDI-CDI
   - name: Data Documentation
     items:
     - name: Colectica for Excel

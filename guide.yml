@@ -79,8 +79,10 @@ categories:
     content: |
       General-purpose DDI editors for describing studies, variables, and data structures. These tools often support DDI 2.x (Codebook) and/or DDI 3.x (Lifecycle) authoring workflows.
 
+      - **[DDI Codebook Studio](https://ddi-metadata-builder.github.io/)**: DDI Codebook Studio is a free, browser-based DDI metadata editor and XML generator for research data documentation. Researchers, data managers, and research data infrastructure professionals can create, edit, structurally validate, and export DDI-Codebook 2.6 metadata locally in their browser.
       - **[DdiEditor](http://code.google.com/p/ddieditor/)**: Key tool in a framework of data processing tools and processes for survey datasets.
       - **[DDI with R](https://cran.r-project.org/web/packages/DDIwR/index.html)**: R package to create, edit, and validate DDI Codebook 2.6 using R commands.
+      - **[Nectar Publisher](https://ddi-developers.github.io/nectar-publisher)**: Nectar Publisher is a free, browser-based tool for documenting tabular datasets. Users import a CSV/TSV, Excel/ODS, SPSS, Stata or SAS file, describe its variables, and export machine-actionable metadata as DDI-Codebook 2.5 XML, DDI-Lifecycle 3.3 XML or DDI-CDI JSON-LD, along with human-readable codebooks in Markdown or HTML. All processing runs locally in the browser, so data never leaves the user's machine.
   - subcategory: Data Documentation
     content: |
       - **[Colectica for Excel](https://www.colectica.com/software/colecticaforexcel/)**: Microsoft Excel add-in for documenting spreadsheet data and exporting the documentation as DDI Lifecycle.

@@ -1,0 +1,25 @@
+category: DDI Authoring & Design
+subcategory: Metadata Editors
+order: 4
+name: Nectar Publisher
+homepage_url: https://ddi-developers.github.io/nectar-publisher
+logo: nectar-publisher.svg
+description: Nectar Publisher is a free, browser-based tool for documenting tabular datasets. Users import a CSV/TSV, Excel/ODS, SPSS, Stata or SAS file, describe its variables, and export machine-actionable metadata as DDI-Codebook 2.5 XML, DDI-Lifecycle 3.3 XML or DDI-CDI JSON-LD, along with human-readable codebooks in Markdown or HTML. All processing runs locally in the browser, so data never leaves the user's machine.
+repo_url: https://github.com/ddi-developers/nectar-publisher
+license: MIT License
+extra:
+  summary_tags: DDI, Editor, Converter, Codebook, Open Source
+  summary_use_case: Document tabular datasets and their variables and generate DDI metadata
+    and codebooks from them.
+  summary_integrations: Vue, JavaScript, WebR (DDIwR), Web-based; works offline
+  summary_personas: Data managers, researchers
+  annotations:
+    availability: In development
+    institution_name: DDI Developers community
+    authors: Olof Olsson, Oliver Hopt, and contributors
+    ddi_standards: DDI Codebook 2.5; DDI Lifecycle 3.3; DDI-CDI
+second_path:
+- DDI Transformation & Processing / Converters
+- DDI Standards / DDI Codebook 2.5
+- DDI Standards / DDI Lifecycle 3.3
+- DDI Standards / DDI-CDI
