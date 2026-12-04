@@ -1,10 +1,10 @@
 category: DDI Examples
 subcategory: DDI Lifecycle 3.3
 order: 1
-name: DDI AllianceExamples Collection
+name: DDI Alliance Examples Collection
 homepage_url: https://ddialliance.org/markup-examples
 logo: ddi-logo.png
-description: Example collectionon the DDI Alliance website
+description: Example collection on the DDI Alliance website
 extra:
   summary_tags: DDI Examples
   summary_personas: Data managers, Developers

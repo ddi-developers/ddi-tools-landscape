@@ -1,0 +1,19 @@
+category: DDI Repositories & Discovery
+subcategory: Repositories & Catalogues
+order: 5
+name: Kuha2
+homepage_url: https://kuha2.readthedocs.io/en/latest/
+logo: fsd.png
+description: Open-source metadata server suite for storing social science research metadata and serving it through OAI-PMH and other protocols.
+license: EUPL
+extra:
+  summary_tags: DDI, Repository, OAI-PMH, Open Source
+  summary_use_case: Store and publish DDI metadata for harvesting
+  summary_integrations: Python, MongoDB, REST APIs
+  summary_personas: Data managers, repository developers
+  annotations:
+    availability: In production
+    institution_name: Finnish Social Science Data Archive (FSD)
+    ddi_standards: DDI Codebook 2.5
+second_path:
+  - DDI Standards / DDI Codebook 2.5

@@ -1,0 +1,14 @@
+category: DDI APIs
+subcategory: DDI Lifecycle 3.3
+order: 3
+name: SND OAI-PMH
+homepage_url: https://api.researchdata.se/oai-pmh?verb=ListRecords&metadataPrefix=ddi33
+logo: snd.svg
+description: Harvest DDI Lifecycle 3.3 and DDI Codebook 2.6 metadata from Researchdata.se through OAI-PMH.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Swedish National Data Service (SND)
+    ddi_standards: DDI Lifecycle 3.3, DDI Codebook 2.6
+second_path:
+  - DDI APIs / DDI Codebook 2.6

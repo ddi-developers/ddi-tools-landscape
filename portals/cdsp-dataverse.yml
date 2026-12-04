@@ -1,0 +1,15 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.5
+order: 5
+name: CDSP Dataverse
+homepage_url: https://data.sciencespo.fr/dataverse/cdsp
+logo: cnrs.png
+description: Search and access research datasets curated by the Centre for Socio-Political Data at Sciences Po. Metadata is available for harvesting in DDI Codebook 2.5.
+extra:
+  summary_tags: DDI, Dataverse, Repository, Catalogue
+  summary_use_case: Discover and access research data
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: Centre for Socio-Political Data (CDSP), Sciences Po
+    ddi_standards: DDI Codebook 2.5

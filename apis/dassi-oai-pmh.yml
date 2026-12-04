@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: DASSI OAI-PMH
+homepage_url: https://oai.dassi-archive.it/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: dassi.png
+description: Harvest DDI Codebook 2.5 metadata from the Data Archive for Social Sciences in Italy.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Data Archive for Social Sciences in Italy (DASSI)
+    ddi_standards: DDI Codebook 2.5

@@ -18,6 +18,9 @@ colors:
   color6: "rgba(0, 51, 102, 0.7)"    # DDI blue overlay
   color7: "rgba(0, 153, 204, 0.7)"   # DDI accent overlay
 
+images:
+  favicon: favicon.png
+
 description: |
   The DDI Alliance Tools Landscape provides a comprehensive, interactive catalogue of tools, editors, converters, and resources for the Data Documentation Initiative (DDI) community. Explore, compare, and discover solutions for metadata, survey design, data protection, and more.
 
@@ -48,7 +51,6 @@ groups:
   - Survey & Data Collection Tools
   - DDI Transformation & Processing
   - DDI Repositories & Discovery
-  - Statistical & Research Data Tools
   - DDI Profiles
   - DDI Standards
   - DDI Resources & Collections

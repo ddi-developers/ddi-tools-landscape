@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: ADP OAI-PMH
+homepage_url: https://www.adp.fdv.uni-lj.si/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: adp.png
+description: Harvest DDI Codebook 2.5 metadata from the Slovenian Social Science Data Archives.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Slovenian Social Science Data Archives (ADP)
+    ddi_standards: DDI Codebook 2.5

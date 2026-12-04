@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: SODHA OAI-PMH
+homepage_url: https://www.sodha.be/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: sodha.png
+description: Harvest DDI Codebook metadata from the Social Sciences and Digital Humanities Archive.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Social Sciences and Digital Humanities Archive (SODHA)
+    ddi_standards: DDI Codebook 2.5

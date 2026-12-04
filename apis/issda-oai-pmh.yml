@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: ISSDA OAI-PMH
+homepage_url: https://dataverse-ucd.4science.cloud/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: issda.png
+description: Harvest DDI Codebook metadata from the Irish Social Science Data Archive.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Irish Social Science Data Archive (ISSDA)
+    ddi_standards: DDI Codebook 2.5

@@ -79,12 +79,12 @@ categories:
     content: |
       General-purpose DDI editors for describing studies, variables, and data structures. These tools often support DDI 2.x (Codebook) and/or DDI 3.x (Lifecycle) authoring workflows.
 
-      - **[DDI 3.0 Editor-Lite](http://www.ddialliance.org/hubfs/sites/default/files/ddi3/editor-lite-3/DDI_v2dot2.htm)**: Authoring tool produced by ICPSR that supports production of DDI 3.0 instances.
       - **[DdiEditor](http://code.google.com/p/ddieditor/)**: Key tool in a framework of data processing tools and processes for survey datasets.
       - **[DDI with R](https://cran.r-project.org/web/packages/DDIwR/index.html)**: R package to create, edit, and validate DDI Codebook 2.6 using R commands.
   - subcategory: Data Documentation
     content: |
       - **[Colectica for Excel](https://www.colectica.com/software/colecticaforexcel/)**: Free tool to document spreadsheet data using the DDI standard.
+      - **[CESSDA Metadata Validator (CMV)](https://cmv.cessda.eu/)**: Validate DDI metadata records against DDI Profiles, including profiles for compatibility with the CESSDA Data Catalogue and European Question Bank.
 - category: Survey & Data Collection Tools
   subcategories:
   - subcategory: Questionnaire Editors
@@ -105,9 +105,6 @@ categories:
   - subcategory: Questionnaire Generation
     content: |
       - **[Eno](https://github.com/InseeFr/Eno)**: Metadata-driven survey data collection process including a questionnaire generator developed by Insee.
-  - subcategory: Data Collection & Entry
-    content: |
-      - **[EpiData Software](http://www.epidata.dk/)**: Software package for data definitions, documentation, entry, and analysis based on DDI standards.
 - category: DDI Transformation & Processing
   subcategories:
   - subcategory: Converters
@@ -116,14 +113,12 @@ categories:
 
       - **[StatConverter](https://roda.github.io/StatConverter/)**: Cross-platform software to convert major statistical software datasets to DDI Codebook.
       - **[DDI to DDL](http://sda.berkeley.edu/ddi/tools/)**: Online DDI to DDL conversion service.
-      - **[XCONVERT](http://sda.berkeley.edu/ddi/tools/)**: Tool to convert SAS, SPSS, and Stata data definitions to DDI.
-      - **[DDI DExT](http://www.docstoc.com/docs/159004579/Quantitative-DExT-project---DExT---UK-Data-Archive)**: Tool to import data and DDI metadata from SPSS files with conversion to ASCII and re-export to SAS, Stata, and SPSS.
+      - **[XCONVERT](https://sda.berkeley.edu/ddi/tools/xconvert.html)**: Tool to convert SAS, SPSS, and Stata data definitions to DDI.
   - subcategory: Transformation
     content: |
       Tools for transforming DDI metadata into other formats, such as HTML, RDF, or DataCite, using XSLT or similar technologies.
 
       - **[DDI-XSLT](https://github.com/MetadataTransform/ddi-xslt)**: Collection of XSLT stylesheets for transforming DDI to other formats.
-      - **[DDI to HTML Stylesheet](http://www.icpsr.umich.edu)**: Tool to transform and format content of DDI documents as HTML pages.
 - category: DDI Repositories & Discovery
   content: |
     Repositories and search engines for DDI metadata, enabling indexing, discovery, and access to data documentation and survey content.
@@ -131,33 +126,49 @@ categories:
   - subcategory: Repositories & Catalogues
     content: |
       - **[Microdata Cataloging Tool (NADA)](https://nada.ihsn.org/)**: Web-based cataloging system for researchers to browse, search, compare, and download census or survey information.
-      - **[CED2AR](https://www.ncrn.cornell.edu/projects/#Metadata_Standards_and_Tools)**: Lightweight DDI 2.5 repository for data documentation and access.
+      - **[CED2AR](https://github.com/ncrncornell/ced2ar)**: Lightweight DDI 2.5 repository for data documentation and access.
       - **[Colectica Portal](http://www.colectica.com/products/web/)**: Web application for data and metadata publication and discovery.
       - **[Colectica Repository](http://www.colectica.com/products/repository/)**: Centralised storage system for managing DDI data resources, collaborative workflows, and version control.
-  - subcategory: Search & Indexing
-    content: |
-      - **[DDI Index](http://assda.anu.edu.au/ddiindex.html)**: Java/JavaScript application for indexing and searching XML files created in DDI format.
+      - **[Kuha2](https://kuha2.readthedocs.io/en/latest/)**: Open-source metadata server suite for storing social science research metadata and serving it through OAI-PMH and other protocols.
   - subcategory: Identifier Resolution
     content: |
       Services and libraries for resolving DDI agency identifiers and related metadata, supporting interoperability and persistent referencing.
 
-      - **[Colectica Resolver](http://resolver.colectica.com)**: DNS-based resolution service for DDI3 agency identifiers and related metadata.
-      - **[Colectica Resolver Library](http://resolver.colectica.com/Home/Develop)**: Library for integrating DNS-based data resolution in applications (.NET and Java).
+      - **[DDI Agency Registry](https://registry.ddialliance.org/)**: Register and look up DDI agency identifiers and discover an agency's listed services through the DNS-based DDI Agency Resolver.
 - category: Statistical & Research Data Tools
   subcategories:
   - subcategory: Data Protection
     content: |
       Tools for anonymisation and protection of statistical data, supporting disclosure control and privacy for DDI-compliant datasets.
-
-      - **[DDI Data Description Statistics Protection Software](http://www.adp.fdv.uni-lj.si/eng/za_uporabnike/usposabljanje_uporabnikov/orodje_zascita_statistik/)**: Tool for anonymisation of DDI-standard univariate statistics, protecting aggregated data directly in XML.
-  - subcategory: Data Analysis & Preparation
-    content: |
-      - **[EpiData Software](http://www.epidata.dk/)**: Software package for data definitions, documentation, entry, and analysis based on DDI standards.
 - category: DDI Portals
   subcategories:
+  - subcategory: DDI Codebook 2.5
+    content: |
+      - **[CESSDA Data Catalogue](https://datacatalogue.cessda.eu/)**: Search and discover social science data collections from CESSDA Service Providers across Europe.
+      - **[Aila Data Service](https://services.fsd.tuni.fi/catalogue/index?lang=en&study_language=en)**: Browse and discover social science datasets archived by FSD. Some datasets are openly downloadable; access to others requires registration and acceptance of their terms.
+      - **[ADP Dataverse](https://dataverse.adp.fdv.uni-lj.si/)**: Search and access research data archived by the Slovenian Social Science Data Archives. Dataset metadata can be exported in DDI Codebook 2.5.
+      - **[AUSSDA Dataverse](https://data.aussda.at/)**: Search, access, and cite research datasets from the Austrian Social Science Data Archive. Published metadata can be harvested in DDI Codebook 2.5.
+      - **[CDSP Dataverse](https://data.sciencespo.fr/dataverse/cdsp)**: Search and access research datasets curated by the Centre for Socio-Political Data at Sciences Po. Metadata is available for harvesting in DDI Codebook 2.5.
+      - **[CROSSDA Dataverse](https://data.crossda.hr/)**: Search and access research datasets from the Croatian Social Science Data Archive. Metadata can be harvested in DDI Codebook 2.5.
+      - **[CSDA Dataverse](https://archivdv.soc.cas.cz/)**: Search and access research datasets from the Czech Social Science Data Archive. Metadata can be harvested in DDI Codebook 2.5.
+      - **[DASSI Dataverse](https://data.dassi-archive.it/)**: Search and access social science research datasets archived by DASSI. Dataset metadata can be harvested in DDI Codebook 2.5.
+      - **[DATICE Dataverse](https://gagnis.hi.is/)**: Search and access Icelandic research data archived by DATICE. Dataset metadata can be exported in DDI Codebook 2.5.
+      - **[ISSDA Dataverse](https://issda.ucd.ie/)**: Search and access research datasets from the Irish Social Science Data Archive. Dataset metadata can be harvested in DDI Codebook 2.5.
+      - **[LiDA Dataverse](https://lida.dataverse.lt/)**: Search and access social science and humanities data archived by LiDA. Dataset metadata can be harvested in DDI Codebook 2.5. Some resources are not yet available during the ongoing repository migration.
+      - **[Quetelet-Progedo](https://data.progedo.fr/)**: Search and access French social science and economics research data distributed by ADISP and the Ined Datalab. Metadata is available for harvesting in DDI Codebook 2.5.
+      - **[SODHA Dataverse](https://www.sodha.be/)**: Search, access, and deposit social science and digital humanities research data in the Belgian federal data archive. Dataset metadata can be harvested in DDI Codebook 2.5.
+  - subcategory: DDI Codebook 2.6
+    content: |
+      - **[Researchdata.se](https://researchdata.se/en/catalogue)**: A national portal to find, share, and reuse research data from Swedish research infrastructures. Dataset metadata can be exported in DDI Codebook 2.6 and DDI Lifecycle 3.3.
   - subcategory: DDI Lifecycle 3.3
     content: |
       - **[Closer Discovery](https://discovery.closer.ac.uk/)**
+      - **[GESIS Search](https://search.gesis.org)**: Search for social science Studies and Variable alongside with Literature, Methods and many more
+      - **[CESSDA European Question Bank (EQB)](https://eqb.cessda.eu/)**: Search, compare, and download multilingual survey questions and related study metadata from European archives.
+  - subcategory: Vocabulary Services & Resources
+    content: |
+      - **[CESSDA Vocabulary Service (CVS)](https://vocabularies.cessda.eu/)**: Discover, browse, and download CESSDA controlled vocabularies in a variety of languages.
+      - **[European Language Social Science Thesaurus (ELSST)](https://elsst.cessda.eu/)**: A multilingual social science thesaurus used for data discovery across CESSDA and its national Service Providers.
 - category: DDI Profiles
   subcategories:
   - subcategory: Profile Tooling
@@ -174,11 +185,37 @@ categories:
   - subcategory: DDI Lifecycle 3.1
     content: |
       - **[Colectica DDI Examples](https://github.com/Colectica/ddi-examples/tree/master)**: The Data Documentation Initiative (DDI) is an effort to create an international standard for describing social science and statistical data. The DDI 3 metadata specification covers the entire data lifecycle, and Colectica allows a user to automatically capture this valuable information automatically.
+  - subcategory: DDI Lifecycle 3.3
+    content: |
+      - **[DDI Alliance Examples Collection](https://ddialliance.org/markup-examples)**: Example collection on the DDI Alliance website
 - category: DDI APIs
   subcategories:
+  - subcategory: DDI Codebook 2.5
+    content: |
+      - **[CESSDA Data Catalogue OAI-PMH](https://datacatalogue.cessda.eu/oai-pmh/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25)**: OAI-PMH 2.0 endpoint for harvesting CESSDA Data Catalogue records as DDI Codebook 2.5, Dublin Core, or DataCite.
+      - **[FSD Aila OAI-PMH](https://services.fsd.tuni.fi/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25)**: OAI-PMH 2.0 endpoint for harvesting FSD records in DDI Codebook 2.5 and other metadata formats.
+      - **[ADP OAI-PMH](https://www.adp.fdv.uni-lj.si/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25)**: Harvest DDI Codebook 2.5 metadata from the Slovenian Social Science Data Archives.
+      - **[AUSSDA OAI-PMH](https://data.aussda.at/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest published DDI Codebook metadata from the Austrian Social Science Data Archive.
+      - **[CDSP OAI-PMH](https://data.sciencespo.fr/oai?verb=ListRecords&metadataPrefix=oai_ddi&set=CDSP)**: Harvest DDI Codebook metadata from the Centre for Socio-Political Data collection.
+      - **[CROSSDA OAI-PMH](https://data.crossda.hr/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the Croatian Social Science Data Archive.
+      - **[CSDA OAI-PMH](https://archivdv.soc.cas.cz/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the Czech Social Science Data Archive.
+      - **[DASSI OAI-PMH](https://oai.dassi-archive.it/v0/oai?verb=ListRecords&metadataPrefix=oai_ddi25)**: Harvest DDI Codebook 2.5 metadata from the Data Archive for Social Sciences in Italy.
+      - **[DATICE OAI-PMH](https://dataverse.rhi.hi.is/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the Icelandic Research Data Service.
+      - **[FORS OAI-PMH](https://www.swissubase.ch/oai-pmh/v1/oai?verb=ListRecords&metadataPrefix=oai_ddi25)**: Harvest DDI Codebook 2.5 metadata from FORS through SWISSUbase.
+      - **[GESIS OAI-PMH](https://dbkapps.gesis.org/dbkoai?verb=ListRecords&metadataPrefix=oai_ddi25)**: Harvest DDI Codebook 2.5 metadata from GESIS.
+      - **[ISSDA OAI-PMH](https://dataverse-ucd.4science.cloud/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the Irish Social Science Data Archive.
+      - **[LIDA OAI-PMH](https://lida.dataverse.lt/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the Lithuanian Data Archive.
+      - **[PROGEDO OAI-PMH](https://data.progedo.fr/oai?verb=ListRecords&metadataPrefix=oai_ddi25)**: Harvest DDI Codebook 2.5 metadata from PROGEDO.
+      - **[RDC KDK Repository OAI-PMH](https://openarchive.tk.mta.hu/cgi/oai2?verb=ListRecords&metadataPrefix=ddi)**: Harvest DDI Codebook metadata from the Research Documentation Centre.
+      - **[SODHA OAI-PMH](https://www.sodha.be/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the Social Sciences and Digital Humanities Archive.
+      - **[SoDaNet OAI-PMH](https://datacatalogue.sodanet.gr/oai?verb=ListRecords&metadataPrefix=oai_ddi)**: Harvest DDI Codebook metadata from the SoDaNet data catalogue.
+      - **[UK Data Service OAI-PMH](https://oai.ukdataservice.ac.uk:8443/oai/provider?verb=ListRecords&metadataPrefix=ddi)**: Harvest DDI Codebook metadata from the UK Data Service.
   - subcategory: DDI Lifecycle 3.3
     content: |
       - **[Colectica REST API at Closer](https://discovery.closer.ac.uk/swagger/index.html)**
+      - **[European Social Survey OAI-PMH](https://colectica-ess-published.nsd.no/oai/request?verb=ListRecords&metadataPrefix=oai_ddi33&set=30ea0200-7121-4f01-8d21-a931a182b86d)**: Harvest DDI Lifecycle 3.3 metadata for European Social Survey studies.
+      - **[Sikt OAI-PMH](https://colectica-forskningsdata-published.nsd.no/oai/request?verb=ListRecords&metadataPrefix=oai_ddi33&set=30ea0200-7121-4f01-8d21-a931a182b86d)**: Harvest DDI Lifecycle 3.3 metadata for Sikt studies.
+      - **[SND OAI-PMH](https://api.researchdata.se/oai-pmh?verb=ListRecords&metadataPrefix=ddi33)**: Harvest DDI Lifecycle 3.3 and DDI Codebook 2.6 metadata from Researchdata.se through OAI-PMH.
 - category: DDI Resources & Collections
   subcategories:
   - subcategory: Tool Collections

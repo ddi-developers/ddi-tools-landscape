@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Lifecycle 3.3
+order: 2
+name: Sikt OAI-PMH
+homepage_url: https://colectica-forskningsdata-published.nsd.no/oai/request?verb=ListRecords&metadataPrefix=oai_ddi33&set=30ea0200-7121-4f01-8d21-a931a182b86d
+logo: sikt.svg
+description: Harvest DDI Lifecycle 3.3 metadata for Sikt studies.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Sikt - Norwegian Agency for Shared Services in Education and Research
+    ddi_standards: DDI Lifecycle 3.3

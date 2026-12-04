@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: SoDaNet OAI-PMH
+homepage_url: https://datacatalogue.sodanet.gr/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: sodanet.png
+description: Harvest DDI Codebook metadata from the SoDaNet data catalogue.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: SoDaNet - Greek Research Infrastructure for Social Science
+    ddi_standards: DDI Codebook 2.5
