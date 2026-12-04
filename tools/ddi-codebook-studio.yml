@@ -1,0 +1,25 @@
+category: DDI Authoring & Design
+subcategory: Metadata Editors
+order: 2
+name: DDI Codebook Studio
+homepage_url: https://ddi-metadata-builder.github.io/
+logo: ddi-codebook-studio.png
+description: DDI Codebook Studio is a free, browser-based DDI metadata editor and XML generator for research data documentation. Researchers, data managers, and research data infrastructure professionals can create, edit, structurally validate, and export DDI-Codebook 2.6 metadata locally in their browser.
+repo-url: https://github.com/DDI-Metadata-Builder/ddi-metadata-builder.github.io
+license: MIT License
+extra:
+  summary_tags: DDI, Editor, Open Source
+  summary_use_case: Data documentation in accordance with the international metadata standard
+    for codebooks.
+  summary_integrations: HTML, Javascript, Web-based
+  summary_personas: Data managers, researchers
+  annotations:
+    availability: In production
+    institution_name: DIW Berlin
+    authors: Xiaoyao Han
+    contact_email: xhan@diw.de
+    latest_version: 1.0.0
+    ddi_standards: DDI Codebook 2.6
+second_path:
+- DDI Authoring & Design / Data Documentation
+- DDI Standards / DDI Codebook 2.6
