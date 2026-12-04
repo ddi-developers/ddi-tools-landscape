@@ -1553,7 +1553,7 @@ categories:
       second_path:
       - DDI Portals / DDI Lifecycle 3.2
       - DDI Portals / DDI Lifecycle 3.3
-    - name: Aila Data Service
+    - name: FSD Aila Data Service
       homepage_url: https://services.fsd.tuni.fi/catalogue/index?lang=en&study_language=en
       logo: fsd-aila.png
       description: |
