@@ -146,7 +146,7 @@ categories:
   - subcategory: DDI Codebook 2.5
     content: |
       - **[CESSDA Data Catalogue](https://datacatalogue.cessda.eu/)**: Search and discover social science data collections from CESSDA Service Providers across Europe.
-      - **[Aila Data Service](https://services.fsd.tuni.fi/catalogue/index?lang=en&study_language=en)**: Browse and discover social science datasets archived by FSD. Some datasets are openly downloadable; access to others requires registration and acceptance of their terms.
+      - **[FSD Aila Data Service](https://services.fsd.tuni.fi/catalogue/index?lang=en&study_language=en)**: Browse and discover social science datasets archived by FSD. Some datasets are openly downloadable; access to others requires registration and acceptance of their terms.
       - **[ADP Dataverse](https://dataverse.adp.fdv.uni-lj.si/)**: Search and access research data archived by the Slovenian Social Science Data Archives. Dataset metadata can be exported in DDI Codebook 2.5.
       - **[AUSSDA Dataverse](https://data.aussda.at/)**: Search, access, and cite research datasets from the Austrian Social Science Data Archive. Published metadata can be harvested in DDI Codebook 2.5.
       - **[CDSP Dataverse](https://data.sciencespo.fr/dataverse/cdsp)**: Search and access research datasets curated by the Centre for Socio-Political Data at Sciences Po. Metadata is available for harvesting in DDI Codebook 2.5.
