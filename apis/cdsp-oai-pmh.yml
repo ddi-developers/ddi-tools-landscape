@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: CDSP OAI-PMH
+homepage_url: https://data.sciencespo.fr/oai?verb=ListRecords&metadataPrefix=oai_ddi&set=CDSP
+logo: cnrs.png
+description: Harvest DDI Codebook metadata from the Centre for Socio-Political Data collection.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Centre for Socio-Political Data (CDSP), Sciences Po
+    ddi_standards: DDI Codebook 2.5

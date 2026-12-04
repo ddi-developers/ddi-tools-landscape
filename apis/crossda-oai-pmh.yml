@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: CROSSDA OAI-PMH
+homepage_url: https://data.crossda.hr/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: crossda.png
+description: Harvest DDI Codebook metadata from the Croatian Social Science Data Archive.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Croatian Social Science Data Archive (CROSSDA)
+    ddi_standards: DDI Codebook 2.5

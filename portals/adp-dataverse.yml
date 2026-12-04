@@ -1,0 +1,15 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.5
+order: 3
+name: ADP Dataverse
+homepage_url: https://dataverse.adp.fdv.uni-lj.si/
+logo: adp.png
+description: Search and access research data archived by the Slovenian Social Science Data Archives. Dataset metadata can be exported in DDI Codebook 2.5.
+extra:
+  summary_tags: DDI, Dataverse, Repository, Catalogue
+  summary_use_case: Discover and access research data
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: Slovenian Social Science Data Archives (ADP)
+    ddi_standards: DDI Codebook 2.5

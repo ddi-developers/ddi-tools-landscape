@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: FORS OAI-PMH
+homepage_url: https://www.swissubase.ch/oai-pmh/v1/oai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: fors.png
+description: Harvest DDI Codebook 2.5 metadata from FORS through SWISSUbase.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: FORS - Swiss Centre of Expertise in the Social Sciences
+    ddi_standards: DDI Codebook 2.5

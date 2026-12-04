@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: PROGEDO OAI-PMH
+homepage_url: https://data.progedo.fr/oai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: progedo.svg
+description: Harvest DDI Codebook 2.5 metadata from PROGEDO.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: PROGEDO
+    ddi_standards: DDI Codebook 2.5

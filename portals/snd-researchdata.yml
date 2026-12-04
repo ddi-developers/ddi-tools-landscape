@@ -1,0 +1,17 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.6
+order: 1
+name: Researchdata.se
+homepage_url: https://researchdata.se/en/catalogue
+logo: snd-researchdata.svg
+description: A national portal to find, share, and reuse research data from Swedish research infrastructures. Dataset metadata can be exported in DDI Codebook 2.6 and DDI Lifecycle 3.3.
+extra:
+  summary_tags: DDI, Catalogue, Discovery, Research Data
+  summary_use_case: Discover and access Swedish research data
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: Swedish National Data Service (SND)
+    ddi_standards: DDI Codebook 2.6, DDI Lifecycle 3.3
+second_path:
+  - DDI Portals / DDI Lifecycle 3.3

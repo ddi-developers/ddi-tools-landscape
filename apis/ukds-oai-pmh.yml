@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: UK Data Service OAI-PMH
+homepage_url: https://oai.ukdataservice.ac.uk:8443/oai/provider?verb=ListRecords&metadataPrefix=ddi
+logo: ukds.png
+description: Harvest DDI Codebook metadata from the UK Data Service.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: UK Data Service
+    ddi_standards: DDI Codebook 2.5

@@ -1,0 +1,15 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.5
+order: 11
+name: LiDA Dataverse
+homepage_url: https://lida.dataverse.lt/
+logo: lida.png
+description: Search and access social science and humanities data archived by LiDA. Dataset metadata can be harvested in DDI Codebook 2.5. Some resources are not yet available during the ongoing repository migration.
+extra:
+  summary_tags: DDI, Dataverse, Repository, Catalogue
+  summary_use_case: Discover and access research data
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: Lithuanian Data Archive for Social Sciences and Humanities (LiDA)
+    ddi_standards: DDI Codebook 2.5

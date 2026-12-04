@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: CSDA OAI-PMH
+homepage_url: https://archivdv.soc.cas.cz/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: csda.svg
+description: Harvest DDI Codebook metadata from the Czech Social Science Data Archive.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Czech Social Science Data Archive (CSDA)
+    ddi_standards: DDI Codebook 2.5

@@ -1,0 +1,15 @@
+category: DDI Portals
+subcategory: DDI Codebook 2.5
+order: 7
+name: CSDA Dataverse
+homepage_url: https://archivdv.soc.cas.cz/
+logo: csda.svg
+description: Search and access research datasets from the Czech Social Science Data Archive. Metadata can be harvested in DDI Codebook 2.5.
+extra:
+  summary_tags: DDI, Dataverse, Repository, Catalogue
+  summary_use_case: Discover and access research data
+  summary_personas: Researchers, data managers, archivists
+  annotations:
+    availability: In production
+    institution_name: Czech Social Science Data Archive (CSDA)
+    ddi_standards: DDI Codebook 2.5

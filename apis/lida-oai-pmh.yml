@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: LIDA OAI-PMH
+homepage_url: https://lida.dataverse.lt/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: lida.png
+description: Harvest DDI Codebook metadata from the Lithuanian Data Archive.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Lithuanian Data Archive (LIDA)
+    ddi_standards: DDI Codebook 2.5

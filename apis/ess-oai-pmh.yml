@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Lifecycle 3.3
+order: 2
+name: European Social Survey OAI-PMH
+homepage_url: https://colectica-ess-published.nsd.no/oai/request?verb=ListRecords&metadataPrefix=oai_ddi33&set=30ea0200-7121-4f01-8d21-a931a182b86d
+logo: ess.svg
+description: Harvest DDI Lifecycle 3.3 metadata for European Social Survey studies.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: European Social Survey (ESS)
+    ddi_standards: DDI Lifecycle 3.3

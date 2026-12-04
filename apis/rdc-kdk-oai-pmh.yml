@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: RDC KDK Repository OAI-PMH
+homepage_url: https://openarchive.tk.mta.hu/cgi/oai2?verb=ListRecords&metadataPrefix=ddi
+logo: rdc-kdk.png
+description: Harvest DDI Codebook metadata from the Research Documentation Centre.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Research Documentation Centre, Centre for Social Sciences, ELTE (KDK)
+    ddi_standards: DDI Codebook 2.5

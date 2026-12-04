@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: DATICE OAI-PMH
+homepage_url: https://dataverse.rhi.hi.is/oai?verb=ListRecords&metadataPrefix=oai_ddi
+logo: datice.png
+description: Harvest DDI Codebook metadata from the Icelandic Research Data Service.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: Icelandic Research Data Service (DATICE)
+    ddi_standards: DDI Codebook 2.5

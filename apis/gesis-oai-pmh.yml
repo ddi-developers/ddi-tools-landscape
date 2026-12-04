@@ -1,0 +1,12 @@
+category: DDI APIs
+subcategory: DDI Codebook 2.5
+order: 3
+name: GESIS OAI-PMH
+homepage_url: https://dbkapps.gesis.org/dbkoai?verb=ListRecords&metadataPrefix=oai_ddi25
+logo: gesis.svg
+description: Harvest DDI Codebook 2.5 metadata from GESIS.
+extra:
+  summary_tags: DDI, OAI-PMH, Harvesting
+  annotations:
+    institution_name: GESIS - Leibniz Institute for the Social Sciences
+    ddi_standards: DDI Codebook 2.5
